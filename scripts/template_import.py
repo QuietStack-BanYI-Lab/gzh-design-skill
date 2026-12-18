@@ -490,11 +490,65 @@ def build_gallery(data):
     print(f'选型台已生成: {GALLERY}（{len(items)} 套，{os.path.getsize(GALLERY) // 1024} KB）')
 
 
+# --------------------------------------------------------------- 静态 API（给 HiAgent 等云端智能体）
+
+API_DIR = os.path.join(SKILL, 'docs', 'api')
+PAGES_BASE = os.environ.get('GZH_PAGES_BASE', 'https://quietstack-banyi-lab.github.io/gzh-design-skill')
+
+
+def build_api(data):
+    """把注册表发布成静态 JSON 接口：/api/index.json 列表，/api/t-{id}.json 单条详情。
+
+    Pages 直接托管，云端智能体用 HTTP GET 取，不需要跑服务。
+    """
+    os.makedirs(API_DIR, exist_ok=True)
+    for old in os.listdir(API_DIR):
+        if old.endswith('.json'):
+            os.remove(os.path.join(API_DIR, old))
+    items = []
+    for e in data['entries']:
+        items.append({
+            'id': e['id'], 'name': e['name'], 'kind': e['kind'],
+            'category': e.get('category') or 'theme',
+            'categoryCN': CAT_CN.get(e.get('category'), '组件库'),
+            'primary': e.get('primary', ''), 'desc': e.get('desc', ''),
+            'chars': (e.get('stats') or {}).get('chars', 0),
+            'detail': f'api/t-{e["id"]}.json',
+            'gallery': f'{PAGES_BASE}/template-gallery.html',
+        })
+        detail = dict(items[-1])
+        detail['underline'] = e.get('underline', '')
+        detail['batch'] = e.get('batch', '')
+        detail['addedAt'] = e.get('addedAt', '')
+        # 说明（色板 / 结构大纲 / 套用要点）
+        entry_path = os.path.join(SKILL, e.get('entry', ''))
+        detail['spec'] = open(entry_path, encoding='utf-8').read() if os.path.exists(entry_path) else ''
+        if e['kind'] == 'shell':
+            html_path = os.path.join(SKILL, (e.get('assets') or {}).get('html', ''))
+            detail['html'] = open(html_path, encoding='utf-8').read() if os.path.exists(html_path) else ''
+            detail['howto'] = '把用户内容替换进同结构的 section，样式串/色值/section 层级原样保留，只换文字与数据。'
+        else:
+            lib_path = os.path.join(SKILL, e.get('entry', ''))
+            detail['library'] = open(lib_path, encoding='utf-8').read() if os.path.exists(lib_path) else ''
+            detail['html'] = ''
+            detail['howto'] = '组件库型（theme）：按 spec 的配方表选组件，从零装配生成整篇 HTML，不要直接套用。'
+        with open(os.path.join(API_DIR, f't-{e["id"]}.json'), 'w', encoding='utf-8') as f:
+            json.dump(detail, f, ensure_ascii=False, indent=1)
+    index = {'count': len(items), 'theme': sum(1 for i in items if i['kind'] == 'theme'),
+             'shell': sum(1 for i in items if i['kind'] == 'shell'),
+             'updated': TODAY, 'gallery': f'{PAGES_BASE}/template-gallery.html',
+             'categories': [[c, CAT_CN[c]] for c in CAT_ORDER],
+             'items': items}
+    with open(os.path.join(API_DIR, 'index.json'), 'w', encoding='utf-8') as f:
+        json.dump(index, f, ensure_ascii=False, indent=1)
+    print(f'静态 API 已生成: {API_DIR}（index.json + {len(items)} 个详情）')
+
+
 # ---------------------------------------------------------------- main
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('cmd', choices=['all', 'themes', 'weixinhost', 'catalog', 'gallery'])
+    ap.add_argument('cmd', choices=['all', 'themes', 'weixinhost', 'catalog', 'gallery', 'api'])
     ap.add_argument('--offline', action='store_true', help='成品壳不联网，直接用本地文件')
     args = ap.parse_args()
 
@@ -504,10 +558,11 @@ def main():
     if args.cmd in ('all', 'weixinhost'):
         ingest_weixinhost(data, offline=args.offline)
     save_registry(data)
-    if args.cmd in ('all', 'themes', 'weixinhost', 'catalog', 'gallery'):
+    if args.cmd in ('all', 'themes', 'weixinhost', 'catalog', 'gallery', 'api'):
         build_catalog(data)
         build_theme_index(data)
         build_gallery(data)
+        build_api(data)
     n_theme = sum(1 for e in data['entries'] if e['kind'] == 'theme')
     n_shell = sum(1 for e in data['entries'] if e['kind'] == 'shell')
     print(f'注册表: {len(data["entries"])} 条（theme {n_theme} / shell {n_shell}）')

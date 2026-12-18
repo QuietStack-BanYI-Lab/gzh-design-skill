@@ -1,0 +1,73 @@
+openapi: 3.0.1
+info:
+  title: GZH 公众号模板库
+  description: 微信公众号排版模板库（91 套）。列表接口返回全部模板元信息，详情接口返回模板说明与可套用的成品 HTML。静态托管于 GitHub Pages，无需鉴权。
+  version: 1.0.0
+servers:
+  - url: https://quietstack-banyi-lab.github.io/gzh-design-skill
+paths:
+  /api/index.json:
+    get:
+      operationId: listTemplates
+      summary: 列出全部模板（可按 kind / category / 关键词在本端筛选）
+      description: 返回 91 套模板的 id、名称、类型（theme 组件库型 / shell 成品壳型）、分类、主色、适用场景、正文字数、详情地址。用它给用户列候选，不要凭记忆编造模板。
+      responses:
+        '200':
+          description: 模板列表
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  count: {type: integer}
+                  theme: {type: integer}
+                  shell: {type: integer}
+                  gallery: {type: string, description: 可视化选型台地址，直接发给用户}
+                  categories: {type: array, items: {type: array, items: {type: string}}}
+                  items:
+                    type: array
+                    items:
+                      type: object
+                      properties:
+                        id: {type: string}
+                        name: {type: string}
+                        kind: {type: string, enum: [theme, shell]}
+                        category: {type: string}
+                        categoryCN: {type: string}
+                        primary: {type: string}
+                        desc: {type: string}
+                        chars: {type: integer}
+                        detail: {type: string}
+                        gallery: {type: string}
+  /api/t-{id}.json:
+    get:
+      operationId: getTemplate
+      summary: 按 id 取单个模板（说明 + 成品 HTML 或组件库全文）
+      description: shell 型返回 html（可直接作为骨架套用）；theme 型返回 library（组件库全文，需按配方装配生成），html 为空。
+      parameters:
+        - name: id
+          in: path
+          required: true
+          description: 模板 id，来自 listTemplates 的 items[].id
+          schema: {type: string}
+      responses:
+        '200':
+          description: 模板详情
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  id: {type: string}
+                  name: {type: string}
+                  kind: {type: string, enum: [theme, shell]}
+                  category: {type: string}
+                  categoryCN: {type: string}
+                  primary: {type: string}
+                  underline: {type: string, description: 仅 theme：正文关键词下划线 CSS}
+                  desc: {type: string}
+                  howto: {type: string, description: 该类型的套用方式}
+                  spec: {type: string, description: 色板频次 / 结构大纲 / 套用要点}
+                  html: {type: string, description: shell 型成品正文 HTML}
+                  library: {type: string, description: theme 型组件库全文}
+                  gallery: {type: string}
