@@ -7,7 +7,7 @@
  "primary": "#231B18",
  "desc": "冷灰深焙工业风，适合精品咖啡烘焙",
  "chars": 25871,
- "detail": "api/t-coffee_bakery.json",
+ "detail": "api/t/coffee_bakery/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

@@ -7,7 +7,7 @@
  "primary": "#5A4632",
  "desc": "牛皮纸和纸胶带，适合生活记录与学习打卡",
  "chars": 23441,
- "detail": "api/t-hand_journal.json",
+ "detail": "api/t/hand_journal/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

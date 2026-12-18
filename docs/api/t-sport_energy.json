@@ -7,7 +7,7 @@
  "primary": "#D2553F",
  "desc": "墨黑荧光绿，适合健身跑步与赛事报名",
  "chars": 28198,
- "detail": "api/t-sport_energy.json",
+ "detail": "api/t/sport_energy/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

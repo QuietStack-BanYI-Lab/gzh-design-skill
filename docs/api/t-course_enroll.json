@@ -7,7 +7,7 @@
  "primary": "#2E4BA8",
  "desc": "藏蓝琥珀票券，适合训练营与课程招生",
  "chars": 24476,
- "detail": "api/t-course_enroll.json",
+ "detail": "api/t/course_enroll/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

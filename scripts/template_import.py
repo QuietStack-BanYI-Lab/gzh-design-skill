@@ -24,6 +24,7 @@
 import argparse
 import datetime
 import json
+import shutil
 import os
 import re
 import sys
@@ -502,9 +503,13 @@ def build_api(data):
     Pages 直接托管，云端智能体用 HTTP GET 取，不需要跑服务。
     """
     os.makedirs(API_DIR, exist_ok=True)
+    # 清空旧的：既有扁平 t-{id}.json，也有目录式 t/{id}/index.json
     for old in os.listdir(API_DIR):
-        if old.endswith('.json'):
-            os.remove(os.path.join(API_DIR, old))
+        p = os.path.join(API_DIR, old)
+        if os.path.isfile(p) and old.endswith('.json'):
+            os.remove(p)
+        elif os.path.isdir(p):
+            shutil.rmtree(p)
     items = []
     for e in data['entries']:
         items.append({
@@ -513,7 +518,8 @@ def build_api(data):
             'categoryCN': CAT_CN.get(e.get('category'), '组件库'),
             'primary': e.get('primary', ''), 'desc': e.get('desc', ''),
             'chars': (e.get('stats') or {}).get('chars', 0),
-            'detail': f'api/t-{e["id"]}.json',
+            # 目录式路径：/api/t/{id}/index.json —— 路径参数独占整段，符合 OpenAPI 规范，导入器不会拒
+            'detail': f'api/t/{e["id"]}/index.json',
             'gallery': f'{PAGES_BASE}/template-gallery.html',
         })
         detail = dict(items[-1])
@@ -533,6 +539,11 @@ def build_api(data):
             detail['html'] = ''
             detail['howto'] = '组件库型（theme）：按 spec 的配方表选组件，从零装配生成整篇 HTML，不要直接套用。'
         with open(os.path.join(API_DIR, f't-{e["id"]}.json'), 'w', encoding='utf-8') as f:
+            json.dump(detail, f, ensure_ascii=False, indent=1)
+        # 同时写目录式路径，供 OpenAPI 插件按 {id} 参数取
+        sub = os.path.join(API_DIR, 't', e['id'])
+        os.makedirs(sub, exist_ok=True)
+        with open(os.path.join(sub, 'index.json'), 'w', encoding='utf-8') as f:
             json.dump(detail, f, ensure_ascii=False, indent=1)
     index = {'count': len(items), 'theme': sum(1 for i in items if i['kind'] == 'theme'),
              'shell': sum(1 for i in items if i['kind'] == 'shell'),

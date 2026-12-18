@@ -7,7 +7,7 @@
  "primary": "#B45309",
  "desc": "深度思考、读书随笔、咖啡馆氛围、观点长文（知性书卷气）",
  "chars": 0,
- "detail": "api/t-caramel-brown.json",
+ "detail": "api/t/caramel-brown/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "border-bottom:2px solid #B45309;font-weight:600;",
  "batch": "builtin-themes",

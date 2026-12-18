@@ -7,7 +7,7 @@
  "primary": "#1CB9FF",
  "desc": "天空蓝调，适合校园通知与教育内容",
  "chars": 12680,
- "detail": "api/t-school.json",
+ "detail": "api/t/school/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

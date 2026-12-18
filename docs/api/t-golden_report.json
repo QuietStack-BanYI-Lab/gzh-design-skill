@@ -7,7 +7,7 @@
  "primary": "#776132",
  "desc": "克制墨金，适合商业案例与年度复盘",
  "chars": 11982,
- "detail": "api/t-golden_report.json",
+ "detail": "api/t/golden_report/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

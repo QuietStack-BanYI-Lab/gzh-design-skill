@@ -7,7 +7,7 @@
  "primary": "#52525B",
  "desc": "设计、科技评论、专业观点、高端品牌（极简克制、留白理性、全灰阶）",
  "chars": 0,
- "detail": "api/t-graphite-minimal.json",
+ "detail": "api/t/graphite-minimal/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "border-bottom:2px solid #52525B;font-weight:600;",
  "batch": "builtin-themes",

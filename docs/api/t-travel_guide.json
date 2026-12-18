@@ -7,7 +7,7 @@
  "primary": "#186B8C",
  "desc": "晴空青蓝，适合旅行攻略与城市漫游",
  "chars": 20243,
- "detail": "api/t-travel_guide.json",
+ "detail": "api/t/travel_guide/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

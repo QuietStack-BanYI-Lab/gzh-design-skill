@@ -7,7 +7,7 @@
  "primary": "#EC2127",
  "desc": "红火喜庆，适合春节祝福与活动通知",
  "chars": 14795,
- "detail": "api/t-spring_festival.json",
+ "detail": "api/t/spring_festival/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

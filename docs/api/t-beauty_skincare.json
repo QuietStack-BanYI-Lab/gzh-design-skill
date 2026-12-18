@@ -7,7 +7,7 @@
  "primary": "#9E4B43",
  "desc": "豆沙粉细框，适合美妆护肤与好物种草",
  "chars": 18284,
- "detail": "api/t-beauty_skincare.json",
+ "detail": "api/t/beauty_skincare/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

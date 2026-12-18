@@ -7,7 +7,7 @@
  "primary": "#C44536",
  "desc": "暖红生态青，适合企业公益与志愿招募",
  "chars": 20941,
- "detail": "api/t-public_welfare.json",
+ "detail": "api/t/public_welfare/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

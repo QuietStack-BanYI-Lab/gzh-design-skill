@@ -7,7 +7,7 @@
  "primary": "#A23E2F",
  "desc": "杂志引号问答块，适合人物故事与创始人访谈",
  "chars": 18190,
- "detail": "api/t-interview.json",
+ "detail": "api/t/interview/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

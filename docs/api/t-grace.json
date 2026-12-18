@@ -7,7 +7,7 @@
  "primary": "#6C5278",
  "desc": "雅紫留白，适合品牌长文与随笔",
  "chars": 8275,
- "detail": "api/t-grace.json",
+ "detail": "api/t/grace/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

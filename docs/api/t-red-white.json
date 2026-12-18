@@ -7,7 +7,7 @@
  "primary": "#DC2626",
  "desc": "深度分析、观点、力量感话题（经典编辑风，编号章节+引言卡+签名区，红色克制点睛）",
  "chars": 0,
- "detail": "api/t-red-white.json",
+ "detail": "api/t/red-white/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "border-bottom:2px solid #FECACA;font-weight:600;",
  "batch": "builtin-themes",

@@ -7,7 +7,7 @@
  "primary": "#D72E26",
  "desc": "红绿冬青，适合圣诞活动与节日营销",
  "chars": 9726,
- "detail": "api/t-christmas.json",
+ "detail": "api/t/christmas/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

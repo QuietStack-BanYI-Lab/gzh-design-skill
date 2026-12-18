@@ -7,7 +7,7 @@
  "primary": "#5E4F7A",
  "desc": "雾紫胶片，适合活动回顾与会议纪要",
  "chars": 26351,
- "detail": "api/t-event_recap.json",
+ "detail": "api/t/event_recap/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

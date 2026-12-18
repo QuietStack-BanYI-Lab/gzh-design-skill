@@ -7,7 +7,7 @@
  "primary": "#0D806F",
  "desc": "清透青绿，适合生活与日常分享",
  "chars": 9205,
- "detail": "api/t-fresh.json",
+ "detail": "api/t/fresh/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

@@ -7,7 +7,7 @@
  "primary": "#A64F61",
  "desc": "莓果暖调，适合人物与情绪故事",
  "chars": 6660,
- "detail": "api/t-warm_story.json",
+ "detail": "api/t/warm_story/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

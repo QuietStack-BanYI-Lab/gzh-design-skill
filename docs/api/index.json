@@ -40,7 +40,7 @@
    "primary": "#059669",
    "desc": "教程、测评、清单、工具盘点（卡片丰富、信息密度高，默认推荐）",
    "chars": 0,
-   "detail": "api/t-moyu-green.json",
+   "detail": "api/t/moyu-green/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -52,7 +52,7 @@
    "primary": "#DC2626",
    "desc": "深度分析、观点、力量感话题（经典编辑风，编号章节+引言卡+签名区，红色克制点睛）",
    "chars": 0,
-   "detail": "api/t-red-white.json",
+   "detail": "api/t/red-white/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -64,7 +64,7 @@
    "primary": "#52525B",
    "desc": "设计、科技评论、专业观点、高端品牌（极简克制、留白理性、全灰阶）",
    "chars": 0,
-   "detail": "api/t-graphite-minimal.json",
+   "detail": "api/t/graphite-minimal/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -76,7 +76,7 @@
    "primary": "#4A5D52",
    "desc": "禅意冥想、极简生活、深度随笔、艺术留白（呼吸感最强）",
    "chars": 0,
-   "detail": "api/t-zen-whitespace.json",
+   "detail": "api/t/zen-whitespace/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -88,7 +88,7 @@
    "primary": "#059669",
    "desc": "测评、工具对比、创意评测（票据/门票视觉隐喻，星级评分+编号+硬阴影卡片）",
    "chars": 0,
-   "detail": "api/t-moyu-ticket.json",
+   "detail": "api/t/moyu-ticket/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -100,7 +100,7 @@
    "primary": "#1E1F23",
    "desc": "内刊手记、深度评测、案例复盘、系统性说明文档（编辑部内刊质感，分节形式多样，信息密度偏高）",
    "chars": 0,
-   "detail": "api/t-olive-journal.json",
+   "detail": "api/t/olive-journal/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -112,7 +112,7 @@
    "primary": "#EA580C",
    "desc": "活力热情、创意盘点、产品宣传、活动推广（明快温暖，杂志感）",
    "chars": 0,
-   "detail": "api/t-amber-orange.json",
+   "detail": "api/t/amber-orange/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -124,7 +124,7 @@
    "primary": "#B45309",
    "desc": "深度思考、读书随笔、咖啡馆氛围、观点长文（知性书卷气）",
    "chars": 0,
-   "detail": "api/t-caramel-brown.json",
+   "detail": "api/t/caramel-brown/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -136,7 +136,7 @@
    "primary": "#6366F1",
    "desc": "知识整理、读书笔记、清单体、方法论拆解、教程盘点（卡片化结构，清单友好）",
    "chars": 0,
-   "detail": "api/t-card-notes.json",
+   "detail": "api/t/card-notes/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -148,7 +148,7 @@
    "primary": "#E8A87C",
    "desc": "温暖治愈、生活随笔、轻杂志、情感与成长话题（大圆角暖调）",
    "chars": 0,
-   "detail": "api/t-cream-warmth.json",
+   "detail": "api/t/cream-warmth/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -160,7 +160,7 @@
    "primary": "#0891B2",
    "desc": "数据复盘、年度报告、增长分析、指标对比（KPI 卡+进度条+柱状图）",
    "chars": 0,
-   "detail": "api/t-data-infographic.json",
+   "detail": "api/t/data-infographic/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -172,7 +172,7 @@
    "primary": "#A87C4F",
    "desc": "深度特稿、人物访谈、文学评论、品牌故事（衬线印刷质感）",
    "chars": 0,
-   "detail": "api/t-editorial-feature.json",
+   "detail": "api/t/editorial-feature/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -184,7 +184,7 @@
    "primary": "#10B981",
    "desc": "产品评测、科技资讯、工具实测、结构化杂志稿（Hero 卡+Case 标签）",
    "chars": 0,
-   "detail": "api/t-emerald-tech.json",
+   "detail": "api/t/emerald-tech/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -196,7 +196,7 @@
    "primary": "#1A1A1A",
    "desc": "高端编辑风、极简观点、品牌内刊、黑白视觉（银灰下划线，墨黑锚点）",
    "chars": 0,
-   "detail": "api/t-mono-black.json",
+   "detail": "api/t/mono-black/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -208,7 +208,7 @@
    "primary": "#475569",
    "desc": "理性评论、建筑感设计、商务观点、无彩色高端稿",
    "chars": 0,
-   "detail": "api/t-slate-minimal.json",
+   "detail": "api/t/slate-minimal/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -220,7 +220,7 @@
    "primary": "#B05A3C",
    "desc": "科技期刊、温润产品稿、案例复盘（暖灰+赤陶点缀，Hero/CTA 结构）",
    "chars": 0,
-   "detail": "api/t-terracotta-tech.json",
+   "detail": "api/t/terracotta-tech/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -232,7 +232,7 @@
    "primary": "#BE2F28",
    "desc": "朱砂剪纸门框，适合年俗与春节指南",
    "chars": 29658,
-   "detail": "api/t-spring_papercut.json",
+   "detail": "api/t/spring_papercut/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -244,7 +244,7 @@
    "primary": "#1F2E66",
    "desc": "靛蓝灯笼橙，适合灯会攻略与亲子活动",
    "chars": 29339,
-   "detail": "api/t-lantern_festival.json",
+   "detail": "api/t/lantern_festival/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -256,7 +256,7 @@
    "primary": "#2E5B57",
    "desc": "黛青日晷，二十四节气通用",
    "chars": 27711,
-   "detail": "api/t-solar_terms.json",
+   "detail": "api/t/solar_terms/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -268,7 +268,7 @@
    "primary": "#9B3026",
    "desc": "枣红八宝，适合腊八习俗与施粥活动",
    "chars": 27252,
-   "detail": "api/t-laba.json",
+   "detail": "api/t/laba/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -280,7 +280,7 @@
    "primary": "#3E2F5B",
    "desc": "暮紫星河鹊桥，适合七夕礼遇与约会",
    "chars": 24884,
-   "detail": "api/t-qixi_starlight.json",
+   "detail": "api/t/qixi_starlight/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -292,7 +292,7 @@
    "primary": "#9C4A2B",
    "desc": "米白陶棕，适合节气科普与餐饮推文",
    "chars": 23920,
-   "detail": "api/t-winter_solstice.json",
+   "detail": "api/t/winter_solstice/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -304,7 +304,7 @@
    "primary": "#6D3B8E",
    "desc": "粉紫花漾金框，适合妇女节致敬与礼遇",
    "chars": 22947,
-   "detail": "api/t-womens_day.json",
+   "detail": "api/t/womens_day/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -316,7 +316,7 @@
    "primary": "#1F3354",
    "desc": "墨蓝报刊风，适合年度复盘与新年计划",
    "chars": 21319,
-   "detail": "api/t-new_year_annual.json",
+   "detail": "api/t/new_year_annual/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -328,7 +328,7 @@
    "primary": "#C81E1E",
    "desc": "红金喜庆，适合跨年祝福与新年寄语",
    "chars": 20276,
-   "detail": "api/t-new_year.json",
+   "detail": "api/t/new_year/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -340,7 +340,7 @@
    "primary": "#C73659",
    "desc": "柔粉信笺风，适合情人节与浪漫礼赠",
    "chars": 19063,
-   "detail": "api/t-valentines_day.json",
+   "detail": "api/t/valentines_day/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -352,7 +352,7 @@
    "primary": "#2A7249",
    "desc": "粽叶青绿细框，适合端午祝福与民俗",
    "chars": 18714,
-   "detail": "api/t-dragon_boat.json",
+   "detail": "api/t/dragon_boat/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -364,7 +364,7 @@
    "primary": "#2B3873",
    "desc": "靛蓝暖金细框，适合中秋祝福与团圆",
    "chars": 18543,
-   "detail": "api/t-mid_autumn.json",
+   "detail": "api/t/mid_autumn/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -376,7 +376,7 @@
    "primary": "#C23B52",
    "desc": "康乃馨暖粉，适合母亲节感恩与亲子",
    "chars": 17988,
-   "detail": "api/t-mothers_day.json",
+   "detail": "api/t/mothers_day/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -388,7 +388,7 @@
    "primary": "#EC2127",
    "desc": "红火喜庆，适合春节祝福与活动通知",
    "chars": 14795,
-   "detail": "api/t-spring_festival.json",
+   "detail": "api/t/spring_festival/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -400,7 +400,7 @@
    "primary": "#438ADF",
    "desc": "冰雪蓝调，适合冬日活动与温暖陪伴",
    "chars": 11514,
-   "detail": "api/t-winter.json",
+   "detail": "api/t/winter/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -412,7 +412,7 @@
    "primary": "#107388",
    "desc": "青绿柳枝，适合清明踏青与传统文化",
    "chars": 10435,
-   "detail": "api/t-qingming.json",
+   "detail": "api/t/qingming/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -424,7 +424,7 @@
    "primary": "#C06423",
    "desc": "深秋橙叶，适合秋季活动与温暖叙事",
    "chars": 10425,
-   "detail": "api/t-autumn.json",
+   "detail": "api/t/autumn/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -436,7 +436,7 @@
    "primary": "#D72E26",
    "desc": "红绿冬青，适合圣诞活动与节日营销",
    "chars": 9726,
-   "detail": "api/t-christmas.json",
+   "detail": "api/t/christmas/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -448,7 +448,7 @@
    "primary": "#58B2FF",
    "desc": "晴空浅蓝，适合夏日活动与清爽内容",
    "chars": 9654,
-   "detail": "api/t-summer.json",
+   "detail": "api/t/summer/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -460,7 +460,7 @@
    "primary": "#E2331F",
    "desc": "中国红金星，适合国庆活动与品牌宣传",
    "chars": 9483,
-   "detail": "api/t-national_day.json",
+   "detail": "api/t/national_day/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -472,7 +472,7 @@
    "primary": "#BD4630",
    "desc": "暖橙花枝，适合春季上新与生活方式",
    "chars": 9367,
-   "detail": "api/t-spring.json",
+   "detail": "api/t/spring/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -484,7 +484,7 @@
    "primary": "#26233A",
    "desc": "8-bit 像素对话框，适合游戏潮玩与年轻社群",
    "chars": 48987,
-   "detail": "api/t-pixel_retro.json",
+   "detail": "api/t/pixel_retro/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -496,7 +496,7 @@
    "primary": "#3D5A3E",
    "desc": "艾草绿宣纸风，适合中医养生与节气食疗",
    "chars": 25919,
-   "detail": "api/t-herbal_wellness.json",
+   "detail": "api/t/herbal_wellness/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -508,7 +508,7 @@
    "primary": "#231B18",
    "desc": "冷灰深焙工业风，适合精品咖啡烘焙",
    "chars": 25871,
-   "detail": "api/t-coffee_bakery.json",
+   "detail": "api/t/coffee_bakery/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -520,7 +520,7 @@
    "primary": "#5A4632",
    "desc": "牛皮纸和纸胶带，适合生活记录与学习打卡",
    "chars": 23441,
-   "detail": "api/t-hand_journal.json",
+   "detail": "api/t/hand_journal/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -532,7 +532,7 @@
    "primary": "#B85314",
    "desc": "奶杏暖橘，适合宠物日记与养宠科普",
    "chars": 21936,
-   "detail": "api/t-pet_life.json",
+   "detail": "api/t/pet_life/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -544,7 +544,7 @@
    "primary": "#2B2D5C",
    "desc": "马卡龙几何，适合社群活动与潮流生活",
    "chars": 21754,
-   "detail": "api/t-memphis_pop.json",
+   "detail": "api/t/memphis_pop/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -556,7 +556,7 @@
    "primary": "#186B8C",
    "desc": "晴空青蓝，适合旅行攻略与城市漫游",
    "chars": 20243,
-   "detail": "api/t-travel_guide.json",
+   "detail": "api/t/travel_guide/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -568,7 +568,7 @@
    "primary": "#9E4B43",
    "desc": "豆沙粉细框，适合美妆护肤与好物种草",
    "chars": 18284,
-   "detail": "api/t-beauty_skincare.json",
+   "detail": "api/t/beauty_skincare/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -580,7 +580,7 @@
    "primary": "#8C5528",
    "desc": "暖木线框，适合家装设计与空间美学",
    "chars": 18260,
-   "detail": "api/t-home_aesthetics.json",
+   "detail": "api/t/home_aesthetics/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -592,7 +592,7 @@
    "primary": "#DE8454",
    "desc": "暖橙菜单风，适合美食探店与餐饮推广",
    "chars": 15067,
-   "detail": "api/t-delicious_food.json",
+   "detail": "api/t/delicious_food/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -604,7 +604,7 @@
    "primary": "#A7BF49",
    "desc": "草木嫩绿，适合出游户外与城市生活",
    "chars": 12468,
-   "detail": "api/t-spring_outing.json",
+   "detail": "api/t/spring_outing/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -616,7 +616,7 @@
    "primary": "#D2553F",
    "desc": "墨黑荧光绿，适合健身跑步与赛事报名",
    "chars": 28198,
-   "detail": "api/t-sport_energy.json",
+   "detail": "api/t/sport_energy/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -628,7 +628,7 @@
    "primary": "#5E4F7A",
    "desc": "雾紫胶片，适合活动回顾与会议纪要",
    "chars": 26351,
-   "detail": "api/t-event_recap.json",
+   "detail": "api/t/event_recap/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -640,7 +640,7 @@
    "primary": "#2E4BA8",
    "desc": "藏蓝琥珀票券，适合训练营与课程招生",
    "chars": 24476,
-   "detail": "api/t-course_enroll.json",
+   "detail": "api/t/course_enroll/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -652,7 +652,7 @@
    "primary": "#1C1B19",
    "desc": "墨黑香槟金，适合高端品牌与臻选服务",
    "chars": 24459,
-   "detail": "api/t-black_gold.json",
+   "detail": "api/t/black_gold/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -664,7 +664,7 @@
    "primary": "#B52222",
    "desc": "红金星芒，适合周年庆典与业绩喜报",
    "chars": 21017,
-   "detail": "api/t-good_news.json",
+   "detail": "api/t/good_news/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -676,7 +676,7 @@
    "primary": "#1F4FA8",
    "desc": "蓝黄商务卡，适合社招校招与雇主品牌",
    "chars": 18843,
-   "detail": "api/t-recruitment.json",
+   "detail": "api/t/recruitment/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -688,7 +688,7 @@
    "primary": "#1B3F8B",
    "desc": "蓝橙几何风，适合峰会论坛与活动报名",
    "chars": 18568,
-   "detail": "api/t-summit_invite.json",
+   "detail": "api/t/summit_invite/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -700,7 +700,7 @@
    "primary": "#1CB9FF",
    "desc": "天空蓝调，适合校园通知与教育内容",
    "chars": 12680,
-   "detail": "api/t-school.json",
+   "detail": "api/t/school/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -712,7 +712,7 @@
    "primary": "#FF5D44",
    "desc": "亮橙红调，适合电商活动与转化内容",
    "chars": 9488,
-   "detail": "api/t-online_retailers.json",
+   "detail": "api/t/online_retailers/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -724,7 +724,7 @@
    "primary": "#FFC548",
    "desc": "明黄撞色，适合促销活动与情绪表达",
    "chars": 9128,
-   "detail": "api/t-passion.json",
+   "detail": "api/t/passion/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -736,7 +736,7 @@
    "primary": "#E1AD66",
    "desc": "香槟金线，适合品牌新品与潮流内容",
    "chars": 7227,
-   "detail": "api/t-fashion.json",
+   "detail": "api/t/fashion/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -748,7 +748,7 @@
    "primary": "#0B57D0",
    "desc": "钛银激光蓝光轨，适合新能源车评与智驾",
    "chars": 25181,
-   "detail": "api/t-ev_mobility.json",
+   "detail": "api/t/ev_mobility/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -760,7 +760,7 @@
    "primary": "#3B3832",
    "desc": "洞石香槟金风，适合建筑空间与招商",
    "chars": 24919,
-   "detail": "api/t-arch_estate.json",
+   "detail": "api/t/arch_estate/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -772,7 +772,7 @@
    "primary": "#164A41",
    "desc": "墨松绿白皮书风，适合行业研报与数据洞察",
    "chars": 23441,
-   "detail": "api/t-data_report.json",
+   "detail": "api/t/data_report/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -784,7 +784,7 @@
    "primary": "#4F4FC8",
    "desc": "深色终端窗口，适合 AI 工具与效率软件",
    "chars": 23137,
-   "detail": "api/t-ai_terminal.json",
+   "detail": "api/t/ai_terminal/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -796,7 +796,7 @@
    "primary": "#C44536",
    "desc": "暖红生态青，适合企业公益与志愿招募",
    "chars": 20941,
-   "detail": "api/t-public_welfare.json",
+   "detail": "api/t/public_welfare/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -808,7 +808,7 @@
    "primary": "#C8161D",
    "desc": "红金庄重，适合党建动态与政务简报",
    "chars": 20876,
-   "detail": "api/t-gov_party.json",
+   "detail": "api/t/gov_party/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -820,7 +820,7 @@
    "primary": "#3A3F45",
    "desc": "石墨铜金，适合企业内刊与新闻动态",
    "chars": 20475,
-   "detail": "api/t-corporate_bulletin.json",
+   "detail": "api/t/corporate_bulletin/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -832,7 +832,7 @@
    "primary": "#1E3566",
    "desc": "藏蓝金线，适合普法解读与财税合规",
    "chars": 19003,
-   "detail": "api/t-legal_finance.json",
+   "detail": "api/t/legal_finance/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -844,7 +844,7 @@
    "primary": "#18758C",
    "desc": "医护青蓝，适合医院门诊与健康科普",
    "chars": 16837,
-   "detail": "api/t-medical_care.json",
+   "detail": "api/t/medical_care/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -856,7 +856,7 @@
    "primary": "#C8231B",
    "desc": "报头红黑细线，适合行业早报与资讯汇总",
    "chars": 16735,
-   "detail": "api/t-news_brief.json",
+   "detail": "api/t/news_brief/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -868,7 +868,7 @@
    "primary": "#024BD8",
    "desc": "科技深蓝，适合产品发布与科技资讯",
    "chars": 10245,
-   "detail": "api/t-technology.json",
+   "detail": "api/t/technology/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -880,7 +880,7 @@
    "primary": "#C64315",
    "desc": "炭黑橙声波风，适合播客文字稿与对谈",
    "chars": 47310,
-   "detail": "api/t-podcast_notes.json",
+   "detail": "api/t/podcast_notes/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -892,7 +892,7 @@
    "primary": "#8C2332",
    "desc": "勃艮第票根风，适合影评剧评与演出看展",
    "chars": 31098,
-   "detail": "api/t-cinema_ticket.json",
+   "detail": "api/t/cinema_ticket/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -904,7 +904,7 @@
    "primary": "#1B5E63",
    "desc": "矿物青蝶翼图版，适合自然科普长文",
    "chars": 24539,
-   "detail": "api/t-nature_atlas.json",
+   "detail": "api/t/nature_atlas/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -916,7 +916,7 @@
    "primary": "#2F4440",
    "desc": "水墨远山朱印，适合国风品牌与文化非遗",
    "chars": 22176,
-   "detail": "api/t-ink_landscape.json",
+   "detail": "api/t/ink_landscape/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -928,7 +928,7 @@
    "primary": "#3E6B5C",
    "desc": "鼠尾草绿，适合心理科普与情绪成长",
    "chars": 21062,
-   "detail": "api/t-mind_healing.json",
+   "detail": "api/t/mind_healing/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -940,7 +940,7 @@
    "primary": "#1B3CE8",
    "desc": "克莱因蓝画廊风，适合看展摄影导览",
    "chars": 20831,
-   "detail": "api/t-gallery_exhibit.json",
+   "detail": "api/t/gallery_exhibit/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -952,7 +952,7 @@
    "primary": "#9B561E",
    "desc": "奶杏暖黄，适合育儿科普与亲子故事",
    "chars": 18444,
-   "detail": "api/t-parenting_baby.json",
+   "detail": "api/t/parenting_baby/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -964,7 +964,7 @@
    "primary": "#A23E2F",
    "desc": "杂志引号问答块，适合人物故事与创始人访谈",
    "chars": 18190,
-   "detail": "api/t-interview.json",
+   "detail": "api/t/interview/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -976,7 +976,7 @@
    "primary": "#8C3B23",
    "desc": "暖纸双线框，适合书评影评与夜读叙事",
    "chars": 18006,
-   "detail": "api/t-literary_excerpt.json",
+   "detail": "api/t/literary_excerpt/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -988,7 +988,7 @@
    "primary": "#4B6CB7",
    "desc": "几何蓝调，适合学习笔记与干货教程",
    "chars": 17424,
-   "detail": "api/t-study_notes.json",
+   "detail": "api/t/study_notes/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -1000,7 +1000,7 @@
    "primary": "#FF7C24",
    "desc": "暖橙气泡，适合轻松可爱的日常表达",
    "chars": 10355,
-   "detail": "api/t-cute.json",
+   "detail": "api/t/cute/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -1012,7 +1012,7 @@
    "primary": "#214B6B",
    "desc": "冷静蓝调，适合行业观察与数据分析",
    "chars": 12645,
-   "detail": "api/t-insight.json",
+   "detail": "api/t/insight/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -1024,7 +1024,7 @@
    "primary": "#776132",
    "desc": "克制墨金，适合商业案例与年度复盘",
    "chars": 11982,
-   "detail": "api/t-golden_report.json",
+   "detail": "api/t/golden_report/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -1036,7 +1036,7 @@
    "primary": "#C45132",
    "desc": "醒目橙调，适合活动、新品与行动指南",
    "chars": 10995,
-   "detail": "api/t-action.json",
+   "detail": "api/t/action/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -1048,7 +1048,7 @@
    "primary": "#1F5EA8",
    "desc": "稳重蓝调，适合大多数通用文章",
    "chars": 10375,
-   "detail": "api/t-default.json",
+   "detail": "api/t/default/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -1060,7 +1060,7 @@
    "primary": "#4B684A",
    "desc": "沉静森绿，适合自然与可持续生活",
    "chars": 9583,
-   "detail": "api/t-forest.json",
+   "detail": "api/t/forest/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -1072,7 +1072,7 @@
    "primary": "#0D806F",
    "desc": "清透青绿，适合生活与日常分享",
    "chars": 9205,
-   "detail": "api/t-fresh.json",
+   "detail": "api/t/fresh/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -1084,7 +1084,7 @@
    "primary": "#6C5278",
    "desc": "雅紫留白，适合品牌长文与随笔",
    "chars": 8275,
-   "detail": "api/t-grace.json",
+   "detail": "api/t/grace/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -1096,7 +1096,7 @@
    "primary": "#8A5A2B",
    "desc": "暖纸棕调，适合故事与生活复盘",
    "chars": 7651,
-   "detail": "api/t-paper.json",
+   "detail": "api/t/paper/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -1108,7 +1108,7 @@
    "primary": "#33363A",
    "desc": "黑白少装饰，适合通知与干货",
    "chars": 7623,
-   "detail": "api/t-simple.json",
+   "detail": "api/t/simple/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   },
   {
@@ -1120,7 +1120,7 @@
    "primary": "#A64F61",
    "desc": "莓果暖调，适合人物与情绪故事",
    "chars": 6660,
-   "detail": "api/t-warm_story.json",
+   "detail": "api/t/warm_story/index.json",
    "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html"
   }
  ]

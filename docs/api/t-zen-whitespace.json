@@ -7,7 +7,7 @@
  "primary": "#4A5D52",
  "desc": "禅意冥想、极简生活、深度随笔、艺术留白（呼吸感最强）",
  "chars": 0,
- "detail": "api/t-zen-whitespace.json",
+ "detail": "api/t/zen-whitespace/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "border-bottom:1.5px solid #B5C8BC;font-weight:500;",
  "batch": "builtin-themes",

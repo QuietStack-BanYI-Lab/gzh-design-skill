@@ -7,7 +7,7 @@
  "primary": "#FFC548",
  "desc": "明黄撞色，适合促销活动与情绪表达",
  "chars": 9128,
- "detail": "api/t-passion.json",
+ "detail": "api/t/passion/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

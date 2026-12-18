@@ -7,7 +7,7 @@
  "primary": "#2A7249",
  "desc": "粽叶青绿细框，适合端午祝福与民俗",
  "chars": 18714,
- "detail": "api/t-dragon_boat.json",
+ "detail": "api/t/dragon_boat/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

@@ -7,7 +7,7 @@
  "primary": "#0891B2",
  "desc": "数据复盘、年度报告、增长分析、指标对比（KPI 卡+进度条+柱状图）",
  "chars": 0,
- "detail": "api/t-data-infographic.json",
+ "detail": "api/t/data-infographic/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "border-bottom:2px solid #06B6D4;font-weight:600;color:#0F172A;",
  "batch": "builtin-themes",

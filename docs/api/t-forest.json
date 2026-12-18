@@ -7,7 +7,7 @@
  "primary": "#4B684A",
  "desc": "沉静森绿，适合自然与可持续生活",
  "chars": 9583,
- "detail": "api/t-forest.json",
+ "detail": "api/t/forest/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

@@ -7,7 +7,7 @@
  "primary": "#BE2F28",
  "desc": "朱砂剪纸门框，适合年俗与春节指南",
  "chars": 29658,
- "detail": "api/t-spring_papercut.json",
+ "detail": "api/t/spring_papercut/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

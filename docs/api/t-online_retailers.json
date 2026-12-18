@@ -7,7 +7,7 @@
  "primary": "#FF5D44",
  "desc": "亮橙红调，适合电商活动与转化内容",
  "chars": 9488,
- "detail": "api/t-online_retailers.json",
+ "detail": "api/t/online_retailers/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

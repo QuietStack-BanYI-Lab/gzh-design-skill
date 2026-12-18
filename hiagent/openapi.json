@@ -1,0 +1,101 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "GZH 公众号模板库",
+    "description": "微信公众号排版模板库（91 套）。listTemplates 返回元信息清单，getTemplate 按 id 返回模板说明与成品 HTML。静态托管，无需鉴权。",
+    "version": "1.1.0"
+  },
+  "servers": [
+    {
+      "url": "https://quietstack-banyi-lab.github.io/gzh-design-skill"
+    }
+  ],
+  "paths": {
+    "/api/index.json": {
+      "get": {
+        "operationId": "listTemplates",
+        "summary": "列出全部模板",
+        "description": "返回 91 套模板的 id、名称、kind（theme 组件库型 / shell 成品壳型）、分类、主色、适用场景、正文字数与详情路径。给用户列候选用它，不要凭记忆编模板名。",
+        "parameters": [],
+        "responses": {
+          "200": {
+            "description": "模板列表",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "count": { "type": "integer", "description": "模板总数" },
+                    "theme": { "type": "integer", "description": "组件库型数量" },
+                    "shell": { "type": "integer", "description": "成品壳型数量" },
+                    "gallery": { "type": "string", "description": "可视化选型台地址，可直接发给用户" },
+                    "items": {
+                      "type": "array",
+                      "description": "模板条目",
+                      "items": {
+                        "type": "object",
+                        "properties": {
+                          "id": { "type": "string", "description": "模板标识，取详情时使用" },
+                          "name": { "type": "string", "description": "中文名" },
+                          "kind": { "type": "string", "description": "theme 或 shell" },
+                          "category": { "type": "string", "description": "题材代码" },
+                          "categoryCN": { "type": "string", "description": "题材中文名" },
+                          "primary": { "type": "string", "description": "主色" },
+                          "desc": { "type": "string", "description": "适用场景" },
+                          "chars": { "type": "integer", "description": "正文字符数" },
+                          "detail": { "type": "string", "description": "详情相对路径" }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/t/{id}/index.json": {
+      "get": {
+        "operationId": "getTemplate",
+        "summary": "按 id 取单个模板",
+        "description": "shell 型返回 html（可直接当骨架套用）；theme 型返回 library（组件库全文，需按配方装配生成），此时 html 为空。",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "description": "模板 id，来自 listTemplates 返回的 items[].id，例如 warm_story",
+            "schema": { "type": "string" }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "模板详情",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "id": { "type": "string" },
+                    "name": { "type": "string" },
+                    "kind": { "type": "string", "description": "theme 或 shell" },
+                    "categoryCN": { "type": "string" },
+                    "primary": { "type": "string" },
+                    "underline": { "type": "string", "description": "仅 theme：正文关键词下划线 CSS" },
+                    "desc": { "type": "string" },
+                    "howto": { "type": "string", "description": "该类模板的套用方式" },
+                    "spec": { "type": "string", "description": "色板频次 / 结构大纲 / 套用要点" },
+                    "html": { "type": "string", "description": "shell 型成品正文 HTML" },
+                    "library": { "type": "string", "description": "theme 型组件库全文" },
+                    "gallery": { "type": "string" }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

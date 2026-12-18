@@ -7,7 +7,7 @@
  "primary": "#2B2D5C",
  "desc": "马卡龙几何，适合社群活动与潮流生活",
  "chars": 21754,
- "detail": "api/t-memphis_pop.json",
+ "detail": "api/t/memphis_pop/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

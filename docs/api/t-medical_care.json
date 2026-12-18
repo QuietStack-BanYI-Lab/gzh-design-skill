@@ -7,7 +7,7 @@
  "primary": "#18758C",
  "desc": "医护青蓝，适合医院门诊与健康科普",
  "chars": 16837,
- "detail": "api/t-medical_care.json",
+ "detail": "api/t/medical_care/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

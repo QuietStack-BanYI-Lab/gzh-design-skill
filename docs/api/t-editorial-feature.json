@@ -7,7 +7,7 @@
  "primary": "#A87C4F",
  "desc": "深度特稿、人物访谈、文学评论、品牌故事（衬线印刷质感）",
  "chars": 0,
- "detail": "api/t-editorial-feature.json",
+ "detail": "api/t/editorial-feature/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "border-bottom:2px solid #A87C4F;font-weight:600;color:#1A1A1A;",
  "batch": "builtin-themes",

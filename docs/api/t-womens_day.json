@@ -7,7 +7,7 @@
  "primary": "#6D3B8E",
  "desc": "粉紫花漾金框，适合妇女节致敬与礼遇",
  "chars": 22947,
- "detail": "api/t-womens_day.json",
+ "detail": "api/t/womens_day/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

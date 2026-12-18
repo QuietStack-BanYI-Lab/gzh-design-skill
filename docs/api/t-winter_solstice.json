@@ -7,7 +7,7 @@
  "primary": "#9C4A2B",
  "desc": "米白陶棕，适合节气科普与餐饮推文",
  "chars": 23920,
- "detail": "api/t-winter_solstice.json",
+ "detail": "api/t/winter_solstice/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

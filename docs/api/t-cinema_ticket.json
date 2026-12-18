@@ -7,7 +7,7 @@
  "primary": "#8C2332",
  "desc": "勃艮第票根风，适合影评剧评与演出看展",
  "chars": 31098,
- "detail": "api/t-cinema_ticket.json",
+ "detail": "api/t/cinema_ticket/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

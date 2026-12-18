@@ -7,7 +7,7 @@
  "primary": "#1F4FA8",
  "desc": "蓝黄商务卡，适合社招校招与雇主品牌",
  "chars": 18843,
- "detail": "api/t-recruitment.json",
+ "detail": "api/t/recruitment/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

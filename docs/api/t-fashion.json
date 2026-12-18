@@ -7,7 +7,7 @@
  "primary": "#E1AD66",
  "desc": "香槟金线，适合品牌新品与潮流内容",
  "chars": 7227,
- "detail": "api/t-fashion.json",
+ "detail": "api/t/fashion/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

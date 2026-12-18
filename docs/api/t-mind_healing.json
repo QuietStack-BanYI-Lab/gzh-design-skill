@@ -7,7 +7,7 @@
  "primary": "#3E6B5C",
  "desc": "鼠尾草绿，适合心理科普与情绪成长",
  "chars": 21062,
- "detail": "api/t-mind_healing.json",
+ "detail": "api/t/mind_healing/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

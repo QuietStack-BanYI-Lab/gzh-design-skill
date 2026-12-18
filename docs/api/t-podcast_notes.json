@@ -7,7 +7,7 @@
  "primary": "#C64315",
  "desc": "炭黑橙声波风，适合播客文字稿与对谈",
  "chars": 47310,
- "detail": "api/t-podcast_notes.json",
+ "detail": "api/t/podcast_notes/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

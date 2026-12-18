@@ -7,7 +7,7 @@
  "primary": "#9B561E",
  "desc": "奶杏暖黄，适合育儿科普与亲子故事",
  "chars": 18444,
- "detail": "api/t-parenting_baby.json",
+ "detail": "api/t/parenting_baby/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

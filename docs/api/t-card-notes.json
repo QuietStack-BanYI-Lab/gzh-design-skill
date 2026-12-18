@@ -7,7 +7,7 @@
  "primary": "#6366F1",
  "desc": "知识整理、读书笔记、清单体、方法论拆解、教程盘点（卡片化结构，清单友好）",
  "chars": 0,
- "detail": "api/t-card-notes.json",
+ "detail": "api/t/card-notes/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "border-bottom:2px solid #C7D2FE;font-weight:600;color:#111827;",
  "batch": "builtin-themes",

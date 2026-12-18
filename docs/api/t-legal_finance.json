@@ -7,7 +7,7 @@
  "primary": "#1E3566",
  "desc": "藏蓝金线，适合普法解读与财税合规",
  "chars": 19003,
- "detail": "api/t-legal_finance.json",
+ "detail": "api/t/legal_finance/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

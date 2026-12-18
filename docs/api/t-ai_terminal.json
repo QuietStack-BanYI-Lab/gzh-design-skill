@@ -7,7 +7,7 @@
  "primary": "#4F4FC8",
  "desc": "深色终端窗口，适合 AI 工具与效率软件",
  "chars": 23137,
- "detail": "api/t-ai_terminal.json",
+ "detail": "api/t/ai_terminal/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

@@ -7,7 +7,7 @@
  "primary": "#164A41",
  "desc": "墨松绿白皮书风，适合行业研报与数据洞察",
  "chars": 23441,
- "detail": "api/t-data_report.json",
+ "detail": "api/t/data_report/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

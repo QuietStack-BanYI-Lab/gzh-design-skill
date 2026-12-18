@@ -7,7 +7,7 @@
  "primary": "#1F3354",
  "desc": "墨蓝报刊风，适合年度复盘与新年计划",
  "chars": 21319,
- "detail": "api/t-new_year_annual.json",
+ "detail": "api/t/new_year_annual/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

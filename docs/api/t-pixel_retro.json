@@ -7,7 +7,7 @@
  "primary": "#26233A",
  "desc": "8-bit 像素对话框，适合游戏潮玩与年轻社群",
  "chars": 48987,
- "detail": "api/t-pixel_retro.json",
+ "detail": "api/t/pixel_retro/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

@@ -7,7 +7,7 @@
  "primary": "#E2331F",
  "desc": "中国红金星，适合国庆活动与品牌宣传",
  "chars": 9483,
- "detail": "api/t-national_day.json",
+ "detail": "api/t/national_day/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

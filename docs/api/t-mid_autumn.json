@@ -7,7 +7,7 @@
  "primary": "#2B3873",
  "desc": "靛蓝暖金细框，适合中秋祝福与团圆",
  "chars": 18543,
- "detail": "api/t-mid_autumn.json",
+ "detail": "api/t/mid_autumn/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

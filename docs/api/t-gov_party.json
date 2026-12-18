@@ -7,7 +7,7 @@
  "primary": "#C8161D",
  "desc": "红金庄重，适合党建动态与政务简报",
  "chars": 20876,
- "detail": "api/t-gov_party.json",
+ "detail": "api/t/gov_party/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

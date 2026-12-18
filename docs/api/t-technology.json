@@ -7,7 +7,7 @@
  "primary": "#024BD8",
  "desc": "科技深蓝，适合产品发布与科技资讯",
  "chars": 10245,
- "detail": "api/t-technology.json",
+ "detail": "api/t/technology/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

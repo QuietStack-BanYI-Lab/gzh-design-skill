@@ -7,7 +7,7 @@
  "primary": "#A7BF49",
  "desc": "草木嫩绿，适合出游户外与城市生活",
  "chars": 12468,
- "detail": "api/t-spring_outing.json",
+ "detail": "api/t/spring_outing/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

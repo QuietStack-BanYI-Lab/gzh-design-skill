@@ -1,85 +1,104 @@
 # 接入 HiAgent（云端智能体）
 
-HiAgent 跑在云上，看不见你本地的 `C:\...` 路径和 `file://` 页面。所以技能拆成三层：**提示词**（会排版）+ **静态 API**（能给模板）+ **选型台链接**（能让人挑）。全部由 GitHub Pages 托管，不需要你跑服务器。
+HiAgent 跑在云上，看不见你本地的 `C:\...` 路径和 `file://` 页面。技能拆成三层：**提示词**（会排版）+ **静态 API**（能给模板）+ **选型台链接**（能让人挑）。
 
-## 0. 先开 Pages（一次性，2 次点击）
+## 一、导入失败先按这个表排查
 
-仓库 `QuietStack-BanYI-Lab/gzh-design-skill` → **Settings → Pages** → Source 选 `Deploy from a branch`，Branch 选 `main` + 目录 `/docs` → Save。
+| 现象 | 原因 | 怎么修 |
+|---|---|---|
+| 导入报「接口不通 / 请求失败 / 404」 | 接口地址还没上线（Pages 没开，或托管目录不对） | 先在浏览器打开 `<base>/api/index.json`，能看到 JSON 才导入 |
+| 导入报「OpenAPI 解析失败 / 不支持该格式」 | 用了 YAML，或平台只吃 3.0.0 | 改用 **`hiagent/openapi.json`**（3.0.0，JSON 版） |
+| 导入报「路径参数非法 / path 含非法字符」 | 旧版路径是 `t-{id}.json`，参数没独占整段 | 已改成 **`/api/t/{id}/index.json`**，用最新版重新导入 |
+| 导入成功但调用报 404 | `servers.url` 指向的域名没部署，或少了子路径 | 改 `servers.url` 为你的真实前缀（结尾不要带 `/`），重新导入 |
+| 调用通但返回一串 HTML 报错页 | 用了 GitHub raw 直链（返回 text/plain 或被墙页） | 用 Pages 或自己的静态站点，别用 raw |
+| 完全不允许导入插件 | 组织策略关闭了自定义插件 | 走下面「四、不导插件也能用」 |
 
-等 1 分钟，访问下面两个地址确认返回内容（不是 404）：
+## 二、三种托管，任选一种（都只需放 `docs/` 目录）
 
-- `https://quietstack-banyi-lab.github.io/gzh-design-skill/api/index.json`
-- `https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html`
+**A. GitHub Pages**：仓库 Settings → Pages → Source `Deploy from a branch`，Branch `main` + 目录 `/docs` → Save。等 1 分钟访问：
 
-> 注意：Pages 只发布 `main` 分支。本重构还在 `feat/template-registry` 分支上，**合并 PR 后**这些文件才会出现在 `main`。想先试，把分支临时设成 Pages 的源即可。
+```
+https://quietstack-banyi-lab.github.io/gzh-design-skill/api/index.json
+```
 
-## 1. 提示词
+Pages 只发布 `main`，本重构在 `feat/template-registry` 上，**先合并 PR** 才有内容。
 
-HiAgent 智能体配置 → 提示词（角色设定）框，把 [system-prompt.md](system-prompt.md) 全文粘进去。它已经包含：两类模板的分流、选型流程、排版必做项、平台红线、交付禁忌。
+**B. 自己服务器 / 内网（推荐给 HiAgent，最稳）**：
 
-**不要把 SKILL.md 直接粘进去**——那份是给有本地文件系统的 agent 用的，里面全是本地路径，云端读不到，会误导模型。
+```bash
+python scripts/serve_api.py --port 8080      # 本机验证，零依赖
+curl http://127.0.0.1:8080/api/index.json
+```
 
-## 2. 插件（取模板的能力）
+上线把 `docs/` 拷到服务器，nginx 静态托管：
 
-HiAgent → 插件/工具 → 自定义插件 → 导入 [openapi.yaml](openapi.yaml)。
+```nginx
+location /gzh/ { alias /var/www/gzh-docs/; charset utf-8; }
+```
 
-导入后智能体就有两个工具：
+然后换前缀重生成，链接会自动跟着变：
+
+```bash
+GZH_PAGES_BASE=https://你的域名/gzh python scripts/template_import.py api
+```
+
+再把 `openapi.json` 里 `servers[0].url` 改成同一个前缀，重新导入。
+
+**C. 对象存储（TOS/OSS）静态托管**：把 `docs/` 全部上传，开静态网站，同上换 `GZH_PAGES_BASE` 重生成。
+
+## 三、导插件（拿到取模板的能力）
+
+HiAgent → 插件/工具 → 自定义插件 → 导入 **`hiagent/openapi.json`**，`servers.url` 填你的真实前缀。得到两个工具：
 
 | 工具 | 作用 |
 |---|---|
-| `listTemplates` | 拉 91 套清单，按需要在本端按 kind / category / 关键词筛 |
+| `listTemplates` | 拉 91 套清单（id / kind / 分类 / 主色 / 字数 / 详情路径） |
 | `getTemplate` | 按 id 取详情：shell 返回成品 `html`，theme 返回组件库 `library` |
 
-如果平台导入时对 `/api/t-{id}.json` 这种"参数后带后缀"的路径报错，改用平台的 **HTTP 请求节点/HTTP 工具**，URL 模板填：
+## 四、不导插件也能用（保底方案）
+
+用平台的 **HTTP 请求节点 / HTTP 工具**（大多数 HiAgent 版本都有），两个请求：
 
 ```
-https://quietstack-banyi-lab.github.io/gzh-design-skill/api/t-{{id}}.json
+GET  <base>/api/index.json
+GET  <base>/api/t/{{id}}/index.json
 ```
 
-效果一样。
+效果和插件完全一样，只是要自己建两个请求节点。
 
-## 3. 知识库（可选，只放选型用的两份）
+## 五、提示词
 
-要上传就只传这两个文件，帮助模型做模糊推荐：
+HiAgent 智能体配置 → 提示词框，把 [system-prompt.md](system-prompt.md) 全文粘进去（已含选型分流、排版必做 7 条、平台红线、交付禁忌）。
 
-- `references/templates/catalog.md`
-- `references/theme-index.md`
+**不要粘 SKILL.md**：那份满是本地路径，云端读不到，会误导模型。
 
-**不要**把 `references/weixinhost/html/*.html`（75 个、1.4 MB）或 `docs/api/` 塞进知识库：切片后取到的是残片 HTML，粘进公众号必然掉样式，正确做法是走插件按 id 整份取。
+## 六、知识库（可选，只放两份）
 
-## 4. 选型台
+只上传 `references/templates/catalog.md` 和 `references/theme-index.md`，帮模型做模糊推荐。
 
-用户说"我自己挑"时，直接把链接发给他：
+**不要**上传 `references/weixinhost/html/*.html`（75 个、1.4 MB）或 `docs/api/`：切片后取到残片 HTML，粘进公众号必然掉样式。正确做法是插件按 id 整份取。
+
+## 七、选型台
+
+用户说"我自己挑"时发他链接：
 
 ```
-https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html
+<base>/template-gallery.html
 ```
 
-页面能力：全部/成品壳/组件库切换、6 类题材筛选、关键词搜索、成品壳真实渲染、每卡「复制 id」。他复制 id 回来说一句就行。
+全部/成品壳/组件库切换、6 类题材筛选、搜索、成品壳真实渲染、每卡「复制 id」。
 
-## 5. 验证（导入后先跑这三句）
+## 八、验证（导入后先跑这三句）
 
 1. 「有什么公众号模板」→ 应回选型台链接 + 6 个题材，不是背一串虚构模板名。
-2. 「用 warm_story 排这篇：……」→ 应调 `getTemplate`，按成品 HTML 套壳，输出里必须带 `<span leaf="">`。
-3. 「帮我把这篇排版」→ 应走 theme 或简约通用 shell，且不主动加署名/点赞文案（红线第 6 条）。
+2. 「用 warm_story 排这篇：……」→ 应调 `getTemplate`，按成品 HTML 套壳，输出必须带 `<span leaf="">`。
+3. 「帮我把这篇排版」→ 走 theme 或简约通用 shell，且不主动加署名/点赞文案。
 
-## 6. 上新模板怎么更新
-
-本地技能目录跑一条命令，把 `docs/api/` 和选型台重建，再 push 到 `main`，Pages 自动生效：
+## 九、上新模板
 
 ```bash
 python scripts/template_import.py weixinhost   # 抓站 + 入册 + 重建 catalog/gallery/api
 git add -A && git commit -m "sync templates" && git push
 ```
 
-模板清单是 `references/templates/registry.json` 一份，HiAgent 侧不需要改任何配置。
-
-## 内网 HiAgent 怎么办
-
-若 HiAgent 访问不了 github.io，把整个 `docs/` 目录传到内网对象存储（TOS/OSS 静态托管），然后本地重跑：
-
-```bash
-GZH_PAGES_BASE=https://你的域名/路径 python scripts/template_import.py api
-```
-
-生成的 `index.json`、`t-*.json` 和选型台里的链接会指向新域名，再把 `openapi.yaml` 的 `servers.url` 改掉重新导入即可。
+HiAgent 侧不用改配置（接口路径不变，只多了新 id）。

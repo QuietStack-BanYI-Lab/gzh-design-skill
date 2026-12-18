@@ -1,8 +1,8 @@
-openapi: 3.0.1
+openapi: 3.0.0
 info:
   title: GZH 公众号模板库
   description: 微信公众号排版模板库（91 套）。列表接口返回全部模板元信息，详情接口返回模板说明与可套用的成品 HTML。静态托管于 GitHub Pages，无需鉴权。
-  version: 1.0.0
+  version: 1.1.0
 servers:
   - url: https://quietstack-banyi-lab.github.io/gzh-design-skill
 paths:
@@ -39,7 +39,7 @@ paths:
                         chars: {type: integer}
                         detail: {type: string}
                         gallery: {type: string}
-  /api/t-{id}.json:
+  /api/t/{id}/index.json:
     get:
       operationId: getTemplate
       summary: 按 id 取单个模板（说明 + 成品 HTML 或组件库全文）

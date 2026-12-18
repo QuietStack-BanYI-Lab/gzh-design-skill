@@ -7,7 +7,7 @@
  "primary": "#214B6B",
  "desc": "冷静蓝调，适合行业观察与数据分析",
  "chars": 12645,
- "detail": "api/t-insight.json",
+ "detail": "api/t/insight/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

@@ -7,7 +7,7 @@
  "primary": "#EA580C",
  "desc": "活力热情、创意盘点、产品宣传、活动推广（明快温暖，杂志感）",
  "chars": 0,
- "detail": "api/t-amber-orange.json",
+ "detail": "api/t/amber-orange/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "border-bottom:2px solid #EA580C;font-weight:600;",
  "batch": "builtin-themes",

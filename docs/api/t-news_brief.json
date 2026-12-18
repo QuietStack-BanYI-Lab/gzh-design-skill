@@ -7,7 +7,7 @@
  "primary": "#C8231B",
  "desc": "报头红黑细线，适合行业早报与资讯汇总",
  "chars": 16735,
- "detail": "api/t-news_brief.json",
+ "detail": "api/t/news_brief/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

@@ -7,7 +7,7 @@
  "primary": "#10B981",
  "desc": "产品评测、科技资讯、工具实测、结构化杂志稿（Hero 卡+Case 标签）",
  "chars": 0,
- "detail": "api/t-emerald-tech.json",
+ "detail": "api/t/emerald-tech/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "border-bottom:2px solid #10B981;",
  "batch": "builtin-themes",

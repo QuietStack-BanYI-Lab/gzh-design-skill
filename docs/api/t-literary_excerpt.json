@@ -7,7 +7,7 @@
  "primary": "#8C3B23",
  "desc": "暖纸双线框，适合书评影评与夜读叙事",
  "chars": 18006,
- "detail": "api/t-literary_excerpt.json",
+ "detail": "api/t/literary_excerpt/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

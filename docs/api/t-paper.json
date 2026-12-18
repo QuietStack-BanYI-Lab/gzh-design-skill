@@ -7,7 +7,7 @@
  "primary": "#8A5A2B",
  "desc": "暖纸棕调，适合故事与生活复盘",
  "chars": 7651,
- "detail": "api/t-paper.json",
+ "detail": "api/t/paper/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

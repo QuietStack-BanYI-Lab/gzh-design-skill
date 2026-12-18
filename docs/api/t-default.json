@@ -7,7 +7,7 @@
  "primary": "#1F5EA8",
  "desc": "稳重蓝调，适合大多数通用文章",
  "chars": 10375,
- "detail": "api/t-default.json",
+ "detail": "api/t/default/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

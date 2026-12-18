@@ -7,7 +7,7 @@
  "primary": "#475569",
  "desc": "理性评论、建筑感设计、商务观点、无彩色高端稿",
  "chars": 0,
- "detail": "api/t-slate-minimal.json",
+ "detail": "api/t/slate-minimal/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "border-bottom:2px solid #475569;font-weight:600;",
  "batch": "builtin-themes",

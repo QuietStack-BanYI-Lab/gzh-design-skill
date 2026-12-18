@@ -7,7 +7,7 @@
  "primary": "#B05A3C",
  "desc": "科技期刊、温润产品稿、案例复盘（暖灰+赤陶点缀，Hero/CTA 结构）",
  "chars": 0,
- "detail": "api/t-terracotta-tech.json",
+ "detail": "api/t/terracotta-tech/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "border-bottom:2px solid #D6D3D1;font-weight:600;",
  "batch": "builtin-themes",

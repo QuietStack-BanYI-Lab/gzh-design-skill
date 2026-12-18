@@ -7,7 +7,7 @@
  "primary": "#4B6CB7",
  "desc": "几何蓝调，适合学习笔记与干货教程",
  "chars": 17424,
- "detail": "api/t-study_notes.json",
+ "detail": "api/t/study_notes/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

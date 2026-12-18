@@ -7,7 +7,7 @@
  "primary": "#1E1F23",
  "desc": "内刊手记、深度评测、案例复盘、系统性说明文档（编辑部内刊质感，分节形式多样，信息密度偏高）",
  "chars": 0,
- "detail": "api/t-olive-journal.json",
+ "detail": "api/t/olive-journal/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "border-bottom:2px solid #ed7b2f;font-weight:600;",
  "batch": "builtin-themes",

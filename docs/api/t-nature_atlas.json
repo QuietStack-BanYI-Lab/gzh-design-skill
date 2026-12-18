@@ -7,7 +7,7 @@
  "primary": "#1B5E63",
  "desc": "矿物青蝶翼图版，适合自然科普长文",
  "chars": 24539,
- "detail": "api/t-nature_atlas.json",
+ "detail": "api/t/nature_atlas/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

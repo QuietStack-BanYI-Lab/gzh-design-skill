@@ -7,7 +7,7 @@
  "primary": "#C23B52",
  "desc": "康乃馨暖粉，适合母亲节感恩与亲子",
  "chars": 17988,
- "detail": "api/t-mothers_day.json",
+ "detail": "api/t/mothers_day/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",

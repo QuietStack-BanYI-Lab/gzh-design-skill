@@ -7,7 +7,7 @@
  "primary": "#3E2F5B",
  "desc": "暮紫星河鹊桥，适合七夕礼遇与约会",
  "chars": 24884,
- "detail": "api/t-qixi_starlight.json",
+ "detail": "api/t/qixi_starlight/index.json",
  "gallery": "https://quietstack-banyi-lab.github.io/gzh-design-skill/template-gallery.html",
  "underline": "",
  "batch": "weixinhost",
