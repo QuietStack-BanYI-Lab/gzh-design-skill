@@ -34,6 +34,7 @@ description: 微信公众号文章排版引擎，将 Markdown 转换为可直接
 - **用户对现有主题都不满意 / 想要新风格** → 走「自定义主题生成」流程（见下节），生成并登记后再回到本步选用。
 - **theme-index 为空** → 停止排版，告知用户需要先添加主题风格（可走「自定义主题生成」）。
 - **用户要「现成的版式花样」而非从零生成** → 走「成品壳（shell）」流程，同样先读 `references/templates/catalog.md`，取 `kind=shell` 的条目。
+- **用户要自己挑模板 / 想先看效果** → 打开 `docs/template-gallery.html` 选型台（见「让用户自选」一节），让他复制 id 回来。
 - **拿不准走哪条** → 先读 `references/templates/catalog.md` 顶部的「先判断走哪条」对照表；它是所有模板的唯一选型入口（`theme` + `shell` 都登记在里面）。
 
 用户定下主题后，才进入该主题内部的组件匹配（第 3、4 步：判定文章类型 → 按该主题的配方表选组件组合）。
@@ -218,6 +219,17 @@ python scripts/template_import.py catalog       # 只按注册表重建 catalog.
 ```
 
 脚本按 `(kind, id)` 幂等 upsert：已存在则原地更新、保留首次入册日期，内容没变报「未变」且不产生 diff；新模板直接追加进同一份注册表并记一条 `batches` 批次记录。**新增一批模板的正确做法就是跑一条命令，不要新建 `*-index.md`。**
+
+## 让用户自选（可视化选型台）
+
+用户说「我自己挑 / 想看看长什么样 / 有什么风格 / 先给我看看再定」时，**不要口述几十条清单，直接把选型台给他**：
+
+- 打开 `docs/template-gallery.html`（本地路径 `file:///.../docs/template-gallery.html`，或用 `present_files` 交付）。
+- 页面能力：**全部 91 / 成品壳 75 / 组件库 16** 三个 tab 切 `kind`；6 类题材 chips 切分类；搜索框按名称、id、场景关键词过滤；成品壳卡片内嵌真实渲染（滚到视口才加载，可直接在手机框里滑动）；每张卡片一个「复制 id」按钮，用户复制的 id 就是下一步要读的模板标识。
+- 用户报回 id 后，按 id 在 `references/templates/registry.json` 查 `kind`：`shell` → 读 `references/weixinhost/html/{id}.html` 当骨架；`theme` → 读 `references/theme-{id}.md` 当组件库。
+- 页面由脚本生成（`template_import.py catalog` / `all` 会自动重建），**不手改**；新增模板后它自动多出卡片。
+
+**只问不看的轻量路径**：用户懒得翻页面时，直接报 6 个题材让他选（节日节气 21 / 生活种草 11 / 活动营销 11 / 行业专业 11 / 人文干货 11 / 简约通用 10），选定后给该类 3 套候选（名称 + 主色 + 一句场景），再由他定 id。
 
 ## 自定义主题生成（第二条工作流）
 

@@ -310,11 +310,191 @@ def build_theme_index(data):
     print(f'主题速查已更新: {THEME_INDEX}（{len(themes)} 套）')
 
 
+# ---------------------------------------------------------------- 可视化选型台
+
+GALLERY = os.path.join(SKILL, 'docs', 'template-gallery.html')
+
+GALLERY_TPL = r'''<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>公众号模板选型台 · __COUNT__ 套</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f5f6f8;color:#1b1d22;font:14px/1.55 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+.bar{position:sticky;top:0;z-index:9;background:rgba(245,246,248,.92);backdrop-filter:blur(12px);border-bottom:1px solid #e4e6eb;padding:14px 20px}
+.bar h1{margin:0 0 10px;font-size:17px;letter-spacing:.2px}
+.bar h1 small{font-weight:400;color:#71757e;margin-left:8px;font-size:12px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.row+.row{margin-top:8px}
+.tab,.chip{border:1px solid #dfe2e8;background:#fff;color:#3b3f47;border-radius:999px;padding:5px 13px;font-size:13px;cursor:pointer;transition:.15s}
+.tab:hover,.chip:hover{border-color:#b9bec8}
+.tab.on{background:#1b1d22;border-color:#1b1d22;color:#fff}
+.chip.on{background:#eef1ff;border-color:#9aa6ef;color:#2f3ba8;font-weight:600}
+input[type=search]{flex:1;min-width:200px;max-width:320px;border:1px solid #dfe2e8;border-radius:10px;padding:7px 12px;font-size:13px;outline:none;background:#fff}
+input[type=search]:focus{border-color:#9aa6ef}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(272px,1fr));gap:18px;padding:20px}
+.card{background:#fff;border:1px solid #e7e9ee;border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:.18s}
+.card:hover{box-shadow:0 6px 24px rgba(20,25,40,.10);transform:translateY(-2px)}
+.thumb{height:430px;background:#f0f1f4;overflow:hidden;position:relative}
+.thumb iframe{width:100%;height:100%;border:0;background:#fff;display:block}
+.thumb .ph{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#9aa0ab;font-size:12px}
+.swatch{height:150px;display:flex}
+.swatch i{flex:1}
+.meta{padding:12px 14px 14px;border-top:1px solid #f0f1f4}
+.name{font-weight:600;font-size:15px;display:flex;align-items:center;gap:8px}
+.dot{width:11px;height:11px;border-radius:50%;flex:0 0 auto;box-shadow:0 0 0 3px rgba(0,0,0,.05)}
+.id{font:12px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:#8a8f99;margin-top:3px}
+.desc{color:#5a5f6a;font-size:12.5px;margin-top:7px;min-height:34px}
+.foot{display:flex;align-items:center;justify-content:space-between;margin-top:10px;gap:8px}
+.tag{font-size:11.5px;color:#71757e;background:#f4f5f7;border-radius:6px;padding:3px 7px}
+.copy{border:1px solid #dfe2e8;background:#fff;border-radius:8px;padding:5px 11px;font-size:12.5px;cursor:pointer;color:#2f3ba8}
+.copy:hover{background:#eef1ff;border-color:#9aa6ef}
+.copy.ok{background:#e8f7ee;border-color:#8fd6a8;color:#1e7a44}
+.empty{padding:60px 20px;text-align:center;color:#9aa0ab}
+footer{padding:24px;color:#9aa0ab;font-size:12px;text-align:center}
+</style>
+</head>
+<body>
+<div class="bar">
+  <h1>公众号模板选型台<small>__COUNT__ 套 · 点卡片上的「复制 id」告诉我选哪套</small></h1>
+  <div class="row" id="tabs">
+    <button class="tab on" data-kind="all">全部 __COUNT__</button>
+    <button class="tab" data-kind="shell">成品壳 __SHELLS__<span style="opacity:.6">（套壳改字）</span></button>
+    <button class="tab" data-kind="theme">组件库 __THEMES__<span style="opacity:.6">（从零生成）</span></button>
+    <input type="search" id="q" placeholder="搜索名称 / id / 场景关键词…">
+  </div>
+  <div class="row" id="chips"></div>
+</div>
+<div class="grid" id="grid"></div>
+<div class="empty" id="empty" hidden>没有匹配的模板</div>
+<footer>由 <code>scripts/template_import.py catalog</code> 从 <code>references/templates/registry.json</code> 生成 · 勿手改</footer>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+const DATA = JSON.parse(document.getElementById('data').textContent);
+const CATS = __CATS__;
+const grid = document.getElementById('grid');
+const chips = document.getElementById('chips');
+const empty = document.getElementById('empty');
+const q = document.getElementById('q');
+let kind = 'all', cat = 'all', kw = '';
+
+chips.innerHTML = CATS.map(c => `<button class="chip on" data-cat="${c[0]}">${c[1]}</button>`).join('');
+document.querySelectorAll('#chips .chip').forEach(b => b.onclick = () => {
+  cat = b.dataset.cat;
+  document.querySelectorAll('#chips .chip').forEach(x => x.classList.toggle('on', x === b));
+  render();
+});
+document.querySelectorAll('#tabs .tab').forEach(b => b.onclick = () => {
+  kind = b.dataset.kind;
+  document.querySelectorAll('#tabs .tab').forEach(x => x.classList.toggle('on', x === b));
+  render();
+});
+q.oninput = () => { kw = q.value.trim().toLowerCase(); render(); };
+
+const io = new IntersectionObserver(es => {
+  es.forEach(en => {
+    if (!en.isIntersecting) return;
+    const c = en.target, id = c.dataset.id;
+    io.unobserve(c);
+    const html = window.SHELL_HTML[id];
+    const box = c.querySelector('.thumb');
+    if (html) {
+      const f = document.createElement('iframe');
+      f.setAttribute('scrolling', 'yes');
+      f.srcdoc = html;
+      box.innerHTML = '';
+      box.appendChild(f);
+    }
+  });
+}, { rootMargin: '300px' });
+
+window.SHELL_HTML = {};
+DATA.forEach(d => { if (d.html) window.SHELL_HTML[d.id] = d.html; });
+
+function render() {
+  const list = DATA.filter(d =>
+    (kind === 'all' || d.kind === kind) &&
+    (cat === 'all' || d.category === cat) &&
+    (!kw || (d.name + ' ' + d.id + ' ' + d.desc).toLowerCase().includes(kw))
+  );
+  empty.hidden = list.length > 0;
+  grid.innerHTML = list.map(d => {
+    const thumb = d.kind === 'shell'
+      ? `<div class="thumb"><div class="ph">滚动到此处加载预览…</div></div>`
+      : `<div class="swatch">${d.dots.map(c => `<i style="background:${c}"></i>`).join('')}</div>`;
+    const stat = d.kind === 'shell' ? `${d.chars.toLocaleString()} 字` : '组件库';
+    return `<article class="card" data-id="${d.id}">
+      ${thumb}
+      <div class="meta">
+        <div class="name"><span class="dot" style="background:${d.primary}"></span>${d.name}</div>
+        <div class="id">${d.id}</div>
+        <div class="desc">${d.desc}</div>
+        <div class="foot">
+          <span class="tag">${d.kind === 'shell' ? d.clabel : '从零装配'} · ${stat}</span>
+          <button class="copy" data-copy="${d.id}">复制 id</button>
+        </div>
+      </div>
+    </article>`;
+  }).join('');
+  grid.querySelectorAll('.card').forEach(c => { if (c.querySelector('.thumb')) io.observe(c); });
+  grid.querySelectorAll('.copy').forEach(b => b.onclick = async () => {
+    try { await navigator.clipboard.writeText(b.dataset.copy); }
+    catch (e) {
+      const t = document.createElement('textarea');
+      t.value = b.dataset.copy; document.body.appendChild(t); t.select();
+      document.execCommand('copy'); t.remove();
+    }
+    const old = b.textContent; b.textContent = '已复制'; b.classList.add('ok');
+    setTimeout(() => { b.textContent = old; b.classList.remove('ok'); }, 1200);
+  });
+}
+render();
+</script>
+</body>
+</html>
+'''
+
+
+def build_gallery(data):
+    """按注册表生成可视化选型台，shell 的成品 HTML 内嵌，滚动到视口才渲染。"""
+    items, cats = [], []
+    for e in data['entries']:
+        rec = {'id': e['id'], 'name': e['name'], 'kind': e['kind'],
+               'category': e.get('category') or 'theme', 'desc': e.get('desc', ''),
+               'primary': e.get('primary', '#888')}
+        rec['clabel'] = CAT_CN.get(rec['category'], '组件库')
+        rec['chars'] = (e.get('stats') or {}).get('chars', 0)
+        if e['kind'] == 'shell':
+            p = os.path.join(SKILL, (e.get('assets') or {}).get('html', ''))
+            rec['html'] = open(p, encoding='utf-8').read() if os.path.exists(p) else ''
+            rec['dots'] = []
+        else:
+            rec['html'] = ''
+            rec['dots'] = [e.get('primary', '#888'), e.get('primary_label') or '#EFEFEF',
+                           '#FFFFFF', e.get('primary', '#888'), '#E9E9EC']
+        items.append(rec)
+    if any(i['kind'] == 'shell' for i in items):
+        cats = [[c, CAT_CN[c]] for c in CAT_ORDER]
+    payload = json.dumps(items, ensure_ascii=False).replace('</', '<\\/')
+    n_shell = sum(1 for i in items if i['kind'] == 'shell')
+    html = (GALLERY_TPL.replace('__DATA__', payload)
+            .replace('__CATS__', json.dumps([['all', '全部题材']] + cats, ensure_ascii=False))
+            .replace('__COUNT__', str(len(items)))
+            .replace('__SHELLS__', str(n_shell))
+            .replace('__THEMES__', str(len(items) - n_shell)))
+    os.makedirs(os.path.dirname(GALLERY), exist_ok=True)
+    with open(GALLERY, 'w', encoding='utf-8') as f:
+        f.write(html)
+    print(f'选型台已生成: {GALLERY}（{len(items)} 套，{os.path.getsize(GALLERY) // 1024} KB）')
+
+
 # ---------------------------------------------------------------- main
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('cmd', choices=['all', 'themes', 'weixinhost', 'catalog'])
+    ap.add_argument('cmd', choices=['all', 'themes', 'weixinhost', 'catalog', 'gallery'])
     ap.add_argument('--offline', action='store_true', help='成品壳不联网，直接用本地文件')
     args = ap.parse_args()
 
@@ -324,9 +504,10 @@ def main():
     if args.cmd in ('all', 'weixinhost'):
         ingest_weixinhost(data, offline=args.offline)
     save_registry(data)
-    if args.cmd in ('all', 'themes', 'weixinhost', 'catalog'):
+    if args.cmd in ('all', 'themes', 'weixinhost', 'catalog', 'gallery'):
         build_catalog(data)
         build_theme_index(data)
+        build_gallery(data)
     n_theme = sum(1 for e in data['entries'] if e['kind'] == 'theme')
     n_shell = sum(1 for e in data['entries'] if e['kind'] == 'shell')
     print(f'注册表: {len(data["entries"])} 条（theme {n_theme} / shell {n_shell}）')
