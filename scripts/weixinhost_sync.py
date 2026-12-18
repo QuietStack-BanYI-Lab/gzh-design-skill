@@ -2,7 +2,7 @@
 """weixinhost 成品模板库同步脚本
 
 从 https://weixinhost.com/templates 抓取全部成品模板，做本地化规整后写入
-references/weixinhost/ 与本文件的同级 weixinhost-index.md。
+references/weixinhost/；索引与选型入口统一由 template_import.py 生成。
 
 用法：
     python3 scripts/weixinhost_sync.py            # 全量同步（覆盖）
@@ -31,7 +31,6 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SKILL = os.path.dirname(HERE)
 REFS = os.path.join(SKILL, 'references')
 OUT = os.path.join(REFS, 'weixinhost')
-INDEX_MD = os.path.join(REFS, 'weixinhost-index.md')
 SITE = 'https://weixinhost.com/templates'
 
 CAT_CN = {'fest': '节日节气', 'life': '生活种草', 'promo': '活动营销',
@@ -326,11 +325,11 @@ def main():
         gallery.append('</div>')
 
     gallery.append('</body></html>')
-    open(INDEX_MD, 'w', encoding='utf-8').write('\n'.join(index_lines) + '\n')
+    # 索引不再由本脚本生成：统一交给 template_import.py 写入 registry.json → catalog.md
     open(os.path.join(SKILL, 'docs', 'weixinhost-gallery.html'), 'w', encoding='utf-8').write('\n'.join(gallery))
     print(f'已写入 {len(rows)} 套 → {OUT}')
-    print('索引:', INDEX_MD)
     print('画廊:', os.path.join(SKILL, 'docs', 'weixinhost-gallery.html'))
+    print('提示: 跑 python scripts/template_import.py weixinhost 更新注册表与 catalog.md')
     return 0
 
 

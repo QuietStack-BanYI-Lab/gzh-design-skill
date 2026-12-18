@@ -1,0 +1,1835 @@
+{
+ "version": 1,
+ "updated": "2026-12-18",
+ "batches": [
+  {
+   "name": "builtin-themes",
+   "addedAt": "2026-12-18",
+   "syncedAt": "2026-12-18",
+   "note": "theme-*.md 组件库型主题"
+  },
+  {
+   "name": "weixinhost",
+   "addedAt": "2026-12-18",
+   "syncedAt": "2026-12-18",
+   "note": "weixinhost.com/templates 成品壳"
+  }
+ ],
+ "entries": [
+  {
+   "id": "moyu-green",
+   "name": "摸鱼绿",
+   "kind": "theme",
+   "category": "theme",
+   "desc": "教程、测评、清单、工具盘点（卡片丰富、信息密度高，默认推荐）",
+   "primary": "#059669",
+   "primary_label": "#059669",
+   "underline": "border-bottom:2px solid #A7F3D0;font-weight:600;",
+   "entry": "references/theme-moyu-green.md",
+   "assets": {},
+   "batch": "builtin-themes",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "red-white",
+   "name": "红白色系",
+   "kind": "theme",
+   "category": "theme",
+   "desc": "深度分析、观点、力量感话题（经典编辑风，编号章节+引言卡+签名区，红色克制点睛）",
+   "primary": "#DC2626",
+   "primary_label": "#DC2626",
+   "underline": "border-bottom:2px solid #FECACA;font-weight:600;",
+   "entry": "references/theme-red-white.md",
+   "assets": {},
+   "batch": "builtin-themes",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "graphite-minimal",
+   "name": "石墨极简风",
+   "kind": "theme",
+   "category": "theme",
+   "desc": "设计、科技评论、专业观点、高端品牌（极简克制、留白理性、全灰阶）",
+   "primary": "#52525B",
+   "primary_label": "#52525B",
+   "underline": "border-bottom:2px solid #52525B;font-weight:600;",
+   "entry": "references/theme-graphite-minimal.md",
+   "assets": {},
+   "batch": "builtin-themes",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "zen-whitespace",
+   "name": "留白禅意风",
+   "kind": "theme",
+   "category": "theme",
+   "desc": "禅意冥想、极简生活、深度随笔、艺术留白（呼吸感最强）",
+   "primary": "#4A5D52",
+   "primary_label": "#4A5D52",
+   "underline": "border-bottom:1.5px solid #B5C8BC;font-weight:500;",
+   "entry": "references/theme-zen-whitespace.md",
+   "assets": {},
+   "batch": "builtin-themes",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "moyu-ticket",
+   "name": "摸鱼票据风",
+   "kind": "theme",
+   "category": "theme",
+   "desc": "测评、工具对比、创意评测（票据/门票视觉隐喻，星级评分+编号+硬阴影卡片）",
+   "primary": "#059669",
+   "primary_label": "#059669",
+   "underline": "border-bottom:2px solid #A7F3D0;font-weight:600;",
+   "entry": "references/theme-moyu-ticket.md",
+   "assets": {},
+   "batch": "builtin-themes",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "olive-journal",
+   "name": "橄榄手记",
+   "kind": "theme",
+   "category": "theme",
+   "desc": "内刊手记、深度评测、案例复盘、系统性说明文档（编辑部内刊质感，分节形式多样，信息密度偏高）",
+   "primary": "#1E1F23",
+   "primary_label": "#1E1F23",
+   "underline": "border-bottom:2px solid #ed7b2f;font-weight:600;",
+   "entry": "references/theme-olive-journal.md",
+   "assets": {},
+   "batch": "builtin-themes",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "amber-orange",
+   "name": "琥珀橘色系",
+   "kind": "theme",
+   "category": "theme",
+   "desc": "活力热情、创意盘点、产品宣传、活动推广（明快温暖，杂志感）",
+   "primary": "#EA580C",
+   "primary_label": "#EA580C",
+   "underline": "border-bottom:2px solid #EA580C;font-weight:600;",
+   "entry": "references/theme-amber-orange.md",
+   "assets": {},
+   "batch": "builtin-themes",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "caramel-brown",
+   "name": "焦糖棕知性风",
+   "kind": "theme",
+   "category": "theme",
+   "desc": "深度思考、读书随笔、咖啡馆氛围、观点长文（知性书卷气）",
+   "primary": "#B45309",
+   "primary_label": "#B45309",
+   "underline": "border-bottom:2px solid #B45309;font-weight:600;",
+   "entry": "references/theme-caramel-brown.md",
+   "assets": {},
+   "batch": "builtin-themes",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "card-notes",
+   "name": "卡片笔记风",
+   "kind": "theme",
+   "category": "theme",
+   "desc": "知识整理、读书笔记、清单体、方法论拆解、教程盘点（卡片化结构，清单友好）",
+   "primary": "#6366F1",
+   "primary_label": "#6366F1",
+   "underline": "border-bottom:2px solid #C7D2FE;font-weight:600;color:#111827;",
+   "entry": "references/theme-card-notes.md",
+   "assets": {},
+   "batch": "builtin-themes",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "cream-warmth",
+   "name": "奶油暖阳风",
+   "kind": "theme",
+   "category": "theme",
+   "desc": "温暖治愈、生活随笔、轻杂志、情感与成长话题（大圆角暖调）",
+   "primary": "#E8A87C",
+   "primary_label": "#E8A87C",
+   "underline": "border-bottom: 2px solid #EDD5B8;font-weight: 600;color: #5C4A3A;",
+   "entry": "references/theme-cream-warmth.md",
+   "assets": {},
+   "batch": "builtin-themes",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "data-infographic",
+   "name": "数据信息图风",
+   "kind": "theme",
+   "category": "theme",
+   "desc": "数据复盘、年度报告、增长分析、指标对比（KPI 卡+进度条+柱状图）",
+   "primary": "#0891B2",
+   "primary_label": "#0891B2",
+   "underline": "border-bottom:2px solid #06B6D4;font-weight:600;color:#0F172A;",
+   "entry": "references/theme-data-infographic.md",
+   "assets": {},
+   "batch": "builtin-themes",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "editorial-feature",
+   "name": "杂志特稿风",
+   "kind": "theme",
+   "category": "theme",
+   "desc": "深度特稿、人物访谈、文学评论、品牌故事（衬线印刷质感）",
+   "primary": "#A87C4F",
+   "primary_label": "#A87C4F",
+   "underline": "border-bottom:2px solid #A87C4F;font-weight:600;color:#1A1A1A;",
+   "entry": "references/theme-editorial-feature.md",
+   "assets": {},
+   "batch": "builtin-themes",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "emerald-tech",
+   "name": "绿色科技风",
+   "kind": "theme",
+   "category": "theme",
+   "desc": "产品评测、科技资讯、工具实测、结构化杂志稿（Hero 卡+Case 标签）",
+   "primary": "#10B981",
+   "primary_label": "#10B981",
+   "underline": "border-bottom:2px solid #10B981;",
+   "entry": "references/theme-emerald-tech.md",
+   "assets": {},
+   "batch": "builtin-themes",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "mono-black",
+   "name": "黑白灰色系",
+   "kind": "theme",
+   "category": "theme",
+   "desc": "高端编辑风、极简观点、品牌内刊、黑白视觉（银灰下划线，墨黑锚点）",
+   "primary": "#1A1A1A",
+   "primary_label": "#1A1A1A",
+   "underline": "border-bottom:2px solid #D1D5DB;font-weight:600;",
+   "entry": "references/theme-mono-black.md",
+   "assets": {},
+   "batch": "builtin-themes",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "slate-minimal",
+   "name": "青石板极简风",
+   "kind": "theme",
+   "category": "theme",
+   "desc": "理性评论、建筑感设计、商务观点、无彩色高端稿",
+   "primary": "#475569",
+   "primary_label": "#475569",
+   "underline": "border-bottom:2px solid #475569;font-weight:600;",
+   "entry": "references/theme-slate-minimal.md",
+   "assets": {},
+   "batch": "builtin-themes",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "terracotta-tech",
+   "name": "赤陶科技风",
+   "kind": "theme",
+   "category": "theme",
+   "desc": "科技期刊、温润产品稿、案例复盘（暖灰+赤陶点缀，Hero/CTA 结构）",
+   "primary": "#B05A3C",
+   "primary_label": "#B05A3C",
+   "underline": "border-bottom:2px solid #D6D3D1;font-weight:600;",
+   "entry": "references/theme-terracotta-tech.md",
+   "assets": {},
+   "batch": "builtin-themes",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "spring_papercut",
+   "name": "春节·剪纸",
+   "kind": "shell",
+   "category": "fest",
+   "desc": "朱砂剪纸门框，适合年俗与春节指南",
+   "primary": "#BE2F28",
+   "underline": "",
+   "entry": "references/weixinhost/spring_papercut.md",
+   "assets": {
+    "html": "references/weixinhost/html/spring_papercut.html",
+    "md": "references/weixinhost/md/spring_papercut.md"
+   },
+   "stats": {
+    "chars": 29658,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "lantern_festival",
+   "name": "元宵·灯市",
+   "kind": "shell",
+   "category": "fest",
+   "desc": "靛蓝灯笼橙，适合灯会攻略与亲子活动",
+   "primary": "#1F2E66",
+   "underline": "",
+   "entry": "references/weixinhost/lantern_festival.md",
+   "assets": {
+    "html": "references/weixinhost/html/lantern_festival.html",
+    "md": "references/weixinhost/md/lantern_festival.md"
+   },
+   "stats": {
+    "chars": 29339,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "solar_terms",
+   "name": "节气·日晷",
+   "kind": "shell",
+   "category": "fest",
+   "desc": "黛青日晷，二十四节气通用",
+   "primary": "#2E5B57",
+   "underline": "",
+   "entry": "references/weixinhost/solar_terms.md",
+   "assets": {
+    "html": "references/weixinhost/html/solar_terms.html",
+    "md": "references/weixinhost/md/solar_terms.md"
+   },
+   "stats": {
+    "chars": 27711,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "laba",
+   "name": "腊八·粥香",
+   "kind": "shell",
+   "category": "fest",
+   "desc": "枣红八宝，适合腊八习俗与施粥活动",
+   "primary": "#9B3026",
+   "underline": "",
+   "entry": "references/weixinhost/laba.md",
+   "assets": {
+    "html": "references/weixinhost/html/laba.html",
+    "md": "references/weixinhost/md/laba.md"
+   },
+   "stats": {
+    "chars": 27252,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "qixi_starlight",
+   "name": "七夕·星河",
+   "kind": "shell",
+   "category": "fest",
+   "desc": "暮紫星河鹊桥，适合七夕礼遇与约会",
+   "primary": "#3E2F5B",
+   "underline": "",
+   "entry": "references/weixinhost/qixi_starlight.md",
+   "assets": {
+    "html": "references/weixinhost/html/qixi_starlight.html",
+    "md": "references/weixinhost/md/qixi_starlight.md"
+   },
+   "stats": {
+    "chars": 24884,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "winter_solstice",
+   "name": "冬至·暖汤",
+   "kind": "shell",
+   "category": "fest",
+   "desc": "米白陶棕，适合节气科普与餐饮推文",
+   "primary": "#9C4A2B",
+   "underline": "",
+   "entry": "references/weixinhost/winter_solstice.md",
+   "assets": {
+    "html": "references/weixinhost/html/winter_solstice.html",
+    "md": "references/weixinhost/md/winter_solstice.md"
+   },
+   "stats": {
+    "chars": 23920,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "womens_day",
+   "name": "妇女节·花漾",
+   "kind": "shell",
+   "category": "fest",
+   "desc": "粉紫花漾金框，适合妇女节致敬与礼遇",
+   "primary": "#6D3B8E",
+   "underline": "",
+   "entry": "references/weixinhost/womens_day.md",
+   "assets": {
+    "html": "references/weixinhost/html/womens_day.html",
+    "md": "references/weixinhost/md/womens_day.md"
+   },
+   "stats": {
+    "chars": 22947,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "new_year_annual",
+   "name": "元旦·年度刊",
+   "kind": "shell",
+   "category": "fest",
+   "desc": "墨蓝报刊风，适合年度复盘与新年计划",
+   "primary": "#1F3354",
+   "underline": "",
+   "entry": "references/weixinhost/new_year_annual.md",
+   "assets": {
+    "html": "references/weixinhost/html/new_year_annual.html",
+    "md": "references/weixinhost/md/new_year_annual.md"
+   },
+   "stats": {
+    "chars": 21319,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "new_year",
+   "name": "元旦·红金",
+   "kind": "shell",
+   "category": "fest",
+   "desc": "红金喜庆，适合跨年祝福与新年寄语",
+   "primary": "#C81E1E",
+   "underline": "",
+   "entry": "references/weixinhost/new_year.md",
+   "assets": {
+    "html": "references/weixinhost/html/new_year.html",
+    "md": "references/weixinhost/md/new_year.md"
+   },
+   "stats": {
+    "chars": 20276,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "valentines_day",
+   "name": "情人节·信笺",
+   "kind": "shell",
+   "category": "fest",
+   "desc": "柔粉信笺风，适合情人节与浪漫礼赠",
+   "primary": "#C73659",
+   "underline": "",
+   "entry": "references/weixinhost/valentines_day.md",
+   "assets": {
+    "html": "references/weixinhost/html/valentines_day.html",
+    "md": "references/weixinhost/md/valentines_day.md"
+   },
+   "stats": {
+    "chars": 19063,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "dragon_boat",
+   "name": "端午·粽叶",
+   "kind": "shell",
+   "category": "fest",
+   "desc": "粽叶青绿细框，适合端午祝福与民俗",
+   "primary": "#2A7249",
+   "underline": "",
+   "entry": "references/weixinhost/dragon_boat.md",
+   "assets": {
+    "html": "references/weixinhost/html/dragon_boat.html",
+    "md": "references/weixinhost/md/dragon_boat.md"
+   },
+   "stats": {
+    "chars": 18714,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "mid_autumn",
+   "name": "中秋·桂月",
+   "kind": "shell",
+   "category": "fest",
+   "desc": "靛蓝暖金细框，适合中秋祝福与团圆",
+   "primary": "#2B3873",
+   "underline": "",
+   "entry": "references/weixinhost/mid_autumn.md",
+   "assets": {
+    "html": "references/weixinhost/html/mid_autumn.html",
+    "md": "references/weixinhost/md/mid_autumn.md"
+   },
+   "stats": {
+    "chars": 18543,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "mothers_day",
+   "name": "母亲节·康乃馨",
+   "kind": "shell",
+   "category": "fest",
+   "desc": "康乃馨暖粉，适合母亲节感恩与亲子",
+   "primary": "#C23B52",
+   "underline": "",
+   "entry": "references/weixinhost/mothers_day.md",
+   "assets": {
+    "html": "references/weixinhost/html/mothers_day.html",
+    "md": "references/weixinhost/md/mothers_day.md"
+   },
+   "stats": {
+    "chars": 17988,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "spring_festival",
+   "name": "春节·红火",
+   "kind": "shell",
+   "category": "fest",
+   "desc": "红火喜庆，适合春节祝福与活动通知",
+   "primary": "#EC2127",
+   "underline": "",
+   "entry": "references/weixinhost/spring_festival.md",
+   "assets": {
+    "html": "references/weixinhost/html/spring_festival.html",
+    "md": "references/weixinhost/md/spring_festival.md"
+   },
+   "stats": {
+    "chars": 14795,
+    "tables": 0
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "winter",
+   "name": "冬日·雪蓝",
+   "kind": "shell",
+   "category": "fest",
+   "desc": "冰雪蓝调，适合冬日活动与温暖陪伴",
+   "primary": "#438ADF",
+   "underline": "",
+   "entry": "references/weixinhost/winter.md",
+   "assets": {
+    "html": "references/weixinhost/html/winter.html",
+    "md": "references/weixinhost/md/winter.md"
+   },
+   "stats": {
+    "chars": 11514,
+    "tables": 0
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "qingming",
+   "name": "清明·踏青",
+   "kind": "shell",
+   "category": "fest",
+   "desc": "青绿柳枝，适合清明踏青与传统文化",
+   "primary": "#107388",
+   "underline": "",
+   "entry": "references/weixinhost/qingming.md",
+   "assets": {
+    "html": "references/weixinhost/html/qingming.html",
+    "md": "references/weixinhost/md/qingming.md"
+   },
+   "stats": {
+    "chars": 10435,
+    "tables": 0
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "autumn",
+   "name": "秋日·落叶",
+   "kind": "shell",
+   "category": "fest",
+   "desc": "深秋橙叶，适合秋季活动与温暖叙事",
+   "primary": "#C06423",
+   "underline": "",
+   "entry": "references/weixinhost/autumn.md",
+   "assets": {
+    "html": "references/weixinhost/html/autumn.html",
+    "md": "references/weixinhost/md/autumn.md"
+   },
+   "stats": {
+    "chars": 10425,
+    "tables": 0
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "christmas",
+   "name": "圣诞·冬礼",
+   "kind": "shell",
+   "category": "fest",
+   "desc": "红绿冬青，适合圣诞活动与节日营销",
+   "primary": "#D72E26",
+   "underline": "",
+   "entry": "references/weixinhost/christmas.md",
+   "assets": {
+    "html": "references/weixinhost/html/christmas.html",
+    "md": "references/weixinhost/md/christmas.md"
+   },
+   "stats": {
+    "chars": 9726,
+    "tables": 0
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "summer",
+   "name": "夏日·清凉",
+   "kind": "shell",
+   "category": "fest",
+   "desc": "晴空浅蓝，适合夏日活动与清爽内容",
+   "primary": "#58B2FF",
+   "underline": "",
+   "entry": "references/weixinhost/summer.md",
+   "assets": {
+    "html": "references/weixinhost/html/summer.html",
+    "md": "references/weixinhost/md/summer.md"
+   },
+   "stats": {
+    "chars": 9654,
+    "tables": 0
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "national_day",
+   "name": "国庆·礼赞",
+   "kind": "shell",
+   "category": "fest",
+   "desc": "中国红金星，适合国庆活动与品牌宣传",
+   "primary": "#E2331F",
+   "underline": "",
+   "entry": "references/weixinhost/national_day.md",
+   "assets": {
+    "html": "references/weixinhost/html/national_day.html",
+    "md": "references/weixinhost/md/national_day.md"
+   },
+   "stats": {
+    "chars": 9483,
+    "tables": 0
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "spring",
+   "name": "春日·花信",
+   "kind": "shell",
+   "category": "fest",
+   "desc": "暖橙花枝，适合春季上新与生活方式",
+   "primary": "#BD4630",
+   "underline": "",
+   "entry": "references/weixinhost/spring.md",
+   "assets": {
+    "html": "references/weixinhost/html/spring.html",
+    "md": "references/weixinhost/md/spring.md"
+   },
+   "stats": {
+    "chars": 9367,
+    "tables": 0
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "pixel_retro",
+   "name": "复古像素",
+   "kind": "shell",
+   "category": "life",
+   "desc": "8-bit 像素对话框，适合游戏潮玩与年轻社群",
+   "primary": "#26233A",
+   "underline": "",
+   "entry": "references/weixinhost/pixel_retro.md",
+   "assets": {
+    "html": "references/weixinhost/html/pixel_retro.html",
+    "md": "references/weixinhost/md/pixel_retro.md"
+   },
+   "stats": {
+    "chars": 48987,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "herbal_wellness",
+   "name": "本草养生",
+   "kind": "shell",
+   "category": "life",
+   "desc": "艾草绿宣纸风，适合中医养生与节气食疗",
+   "primary": "#3D5A3E",
+   "underline": "",
+   "entry": "references/weixinhost/herbal_wellness.md",
+   "assets": {
+    "html": "references/weixinhost/html/herbal_wellness.html",
+    "md": "references/weixinhost/md/herbal_wellness.md"
+   },
+   "stats": {
+    "chars": 25919,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "coffee_bakery",
+   "name": "咖啡烘焙",
+   "kind": "shell",
+   "category": "life",
+   "desc": "冷灰深焙工业风，适合精品咖啡烘焙",
+   "primary": "#231B18",
+   "underline": "",
+   "entry": "references/weixinhost/coffee_bakery.md",
+   "assets": {
+    "html": "references/weixinhost/html/coffee_bakery.html",
+    "md": "references/weixinhost/md/coffee_bakery.md"
+   },
+   "stats": {
+    "chars": 25871,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "hand_journal",
+   "name": "手账·胶带",
+   "kind": "shell",
+   "category": "life",
+   "desc": "牛皮纸和纸胶带，适合生活记录与学习打卡",
+   "primary": "#5A4632",
+   "underline": "",
+   "entry": "references/weixinhost/hand_journal.md",
+   "assets": {
+    "html": "references/weixinhost/html/hand_journal.html",
+    "md": "references/weixinhost/md/hand_journal.md"
+   },
+   "stats": {
+    "chars": 23441,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "pet_life",
+   "name": "萌宠生活",
+   "kind": "shell",
+   "category": "life",
+   "desc": "奶杏暖橘，适合宠物日记与养宠科普",
+   "primary": "#B85314",
+   "underline": "",
+   "entry": "references/weixinhost/pet_life.md",
+   "assets": {
+    "html": "references/weixinhost/html/pet_life.html",
+    "md": "references/weixinhost/md/pet_life.md"
+   },
+   "stats": {
+    "chars": 21936,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "memphis_pop",
+   "name": "几何拼贴",
+   "kind": "shell",
+   "category": "life",
+   "desc": "马卡龙几何，适合社群活动与潮流生活",
+   "primary": "#2B2D5C",
+   "underline": "",
+   "entry": "references/weixinhost/memphis_pop.md",
+   "assets": {
+    "html": "references/weixinhost/html/memphis_pop.html",
+    "md": "references/weixinhost/md/memphis_pop.md"
+   },
+   "stats": {
+    "chars": 21754,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "travel_guide",
+   "name": "文旅攻略",
+   "kind": "shell",
+   "category": "life",
+   "desc": "晴空青蓝，适合旅行攻略与城市漫游",
+   "primary": "#186B8C",
+   "underline": "",
+   "entry": "references/weixinhost/travel_guide.md",
+   "assets": {
+    "html": "references/weixinhost/html/travel_guide.html",
+    "md": "references/weixinhost/md/travel_guide.md"
+   },
+   "stats": {
+    "chars": 20243,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "beauty_skincare",
+   "name": "美妆护肤",
+   "kind": "shell",
+   "category": "life",
+   "desc": "豆沙粉细框，适合美妆护肤与好物种草",
+   "primary": "#9E4B43",
+   "underline": "",
+   "entry": "references/weixinhost/beauty_skincare.md",
+   "assets": {
+    "html": "references/weixinhost/html/beauty_skincare.html",
+    "md": "references/weixinhost/md/beauty_skincare.md"
+   },
+   "stats": {
+    "chars": 18284,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "home_aesthetics",
+   "name": "家居美学",
+   "kind": "shell",
+   "category": "life",
+   "desc": "暖木线框，适合家装设计与空间美学",
+   "primary": "#8C5528",
+   "underline": "",
+   "entry": "references/weixinhost/home_aesthetics.md",
+   "assets": {
+    "html": "references/weixinhost/html/home_aesthetics.html",
+    "md": "references/weixinhost/md/home_aesthetics.md"
+   },
+   "stats": {
+    "chars": 18260,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "delicious_food",
+   "name": "美食探店",
+   "kind": "shell",
+   "category": "life",
+   "desc": "暖橙菜单风，适合美食探店与餐饮推广",
+   "primary": "#DE8454",
+   "underline": "",
+   "entry": "references/weixinhost/delicious_food.md",
+   "assets": {
+    "html": "references/weixinhost/html/delicious_food.html",
+    "md": "references/weixinhost/md/delicious_food.md"
+   },
+   "stats": {
+    "chars": 15067,
+    "tables": 0
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "spring_outing",
+   "name": "户外出游",
+   "kind": "shell",
+   "category": "life",
+   "desc": "草木嫩绿，适合出游户外与城市生活",
+   "primary": "#A7BF49",
+   "underline": "",
+   "entry": "references/weixinhost/spring_outing.md",
+   "assets": {
+    "html": "references/weixinhost/html/spring_outing.html",
+    "md": "references/weixinhost/md/spring_outing.md"
+   },
+   "stats": {
+    "chars": 12468,
+    "tables": 0
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "sport_energy",
+   "name": "运动·能量",
+   "kind": "shell",
+   "category": "promo",
+   "desc": "墨黑荧光绿，适合健身跑步与赛事报名",
+   "primary": "#D2553F",
+   "underline": "",
+   "entry": "references/weixinhost/sport_energy.md",
+   "assets": {
+    "html": "references/weixinhost/html/sport_energy.html",
+    "md": "references/weixinhost/md/sport_energy.md"
+   },
+   "stats": {
+    "chars": 28198,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "event_recap",
+   "name": "活动回顾",
+   "kind": "shell",
+   "category": "promo",
+   "desc": "雾紫胶片，适合活动回顾与会议纪要",
+   "primary": "#5E4F7A",
+   "underline": "",
+   "entry": "references/weixinhost/event_recap.md",
+   "assets": {
+    "html": "references/weixinhost/html/event_recap.html",
+    "md": "references/weixinhost/md/event_recap.md"
+   },
+   "stats": {
+    "chars": 26351,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "course_enroll",
+   "name": "课程招生",
+   "kind": "shell",
+   "category": "promo",
+   "desc": "藏蓝琥珀票券，适合训练营与课程招生",
+   "primary": "#2E4BA8",
+   "underline": "",
+   "entry": "references/weixinhost/course_enroll.md",
+   "assets": {
+    "html": "references/weixinhost/html/course_enroll.html",
+    "md": "references/weixinhost/md/course_enroll.md"
+   },
+   "stats": {
+    "chars": 24476,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "black_gold",
+   "name": "黑金臻选",
+   "kind": "shell",
+   "category": "promo",
+   "desc": "墨黑香槟金，适合高端品牌与臻选服务",
+   "primary": "#1C1B19",
+   "underline": "",
+   "entry": "references/weixinhost/black_gold.md",
+   "assets": {
+    "html": "references/weixinhost/html/black_gold.html",
+    "md": "references/weixinhost/md/black_gold.md"
+   },
+   "stats": {
+    "chars": 24459,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "good_news",
+   "name": "喜报战报",
+   "kind": "shell",
+   "category": "promo",
+   "desc": "红金星芒，适合周年庆典与业绩喜报",
+   "primary": "#B52222",
+   "underline": "",
+   "entry": "references/weixinhost/good_news.md",
+   "assets": {
+    "html": "references/weixinhost/html/good_news.html",
+    "md": "references/weixinhost/md/good_news.md"
+   },
+   "stats": {
+    "chars": 21017,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "recruitment",
+   "name": "企业招聘",
+   "kind": "shell",
+   "category": "promo",
+   "desc": "蓝黄商务卡，适合社招校招与雇主品牌",
+   "primary": "#1F4FA8",
+   "underline": "",
+   "entry": "references/weixinhost/recruitment.md",
+   "assets": {
+    "html": "references/weixinhost/html/recruitment.html",
+    "md": "references/weixinhost/md/recruitment.md"
+   },
+   "stats": {
+    "chars": 18843,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "summit_invite",
+   "name": "峰会邀请",
+   "kind": "shell",
+   "category": "promo",
+   "desc": "蓝橙几何风，适合峰会论坛与活动报名",
+   "primary": "#1B3F8B",
+   "underline": "",
+   "entry": "references/weixinhost/summit_invite.md",
+   "assets": {
+    "html": "references/weixinhost/html/summit_invite.html",
+    "md": "references/weixinhost/md/summit_invite.md"
+   },
+   "stats": {
+    "chars": 18568,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "school",
+   "name": "校园通知",
+   "kind": "shell",
+   "category": "promo",
+   "desc": "天空蓝调，适合校园通知与教育内容",
+   "primary": "#1CB9FF",
+   "underline": "",
+   "entry": "references/weixinhost/school.md",
+   "assets": {
+    "html": "references/weixinhost/html/school.html",
+    "md": "references/weixinhost/md/school.md"
+   },
+   "stats": {
+    "chars": 12680,
+    "tables": 0
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "online_retailers",
+   "name": "电商大促",
+   "kind": "shell",
+   "category": "promo",
+   "desc": "亮橙红调，适合电商活动与转化内容",
+   "primary": "#FF5D44",
+   "underline": "",
+   "entry": "references/weixinhost/online_retailers.md",
+   "assets": {
+    "html": "references/weixinhost/html/online_retailers.html",
+    "md": "references/weixinhost/md/online_retailers.md"
+   },
+   "stats": {
+    "chars": 9488,
+    "tables": 0
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "passion",
+   "name": "活力促销",
+   "kind": "shell",
+   "category": "promo",
+   "desc": "明黄撞色，适合促销活动与情绪表达",
+   "primary": "#FFC548",
+   "underline": "",
+   "entry": "references/weixinhost/passion.md",
+   "assets": {
+    "html": "references/weixinhost/html/passion.html",
+    "md": "references/weixinhost/md/passion.md"
+   },
+   "stats": {
+    "chars": 9128,
+    "tables": 0
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "fashion",
+   "name": "潮流新品",
+   "kind": "shell",
+   "category": "promo",
+   "desc": "香槟金线，适合品牌新品与潮流内容",
+   "primary": "#E1AD66",
+   "underline": "",
+   "entry": "references/weixinhost/fashion.md",
+   "assets": {
+    "html": "references/weixinhost/html/fashion.html",
+    "md": "references/weixinhost/md/fashion.md"
+   },
+   "stats": {
+    "chars": 7227,
+    "tables": 0
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "ev_mobility",
+   "name": "新能源·智行",
+   "kind": "shell",
+   "category": "pro",
+   "desc": "钛银激光蓝光轨，适合新能源车评与智驾",
+   "primary": "#0B57D0",
+   "underline": "",
+   "entry": "references/weixinhost/ev_mobility.md",
+   "assets": {
+    "html": "references/weixinhost/html/ev_mobility.html",
+    "md": "references/weixinhost/md/ev_mobility.md"
+   },
+   "stats": {
+    "chars": 25181,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "arch_estate",
+   "name": "建筑空间",
+   "kind": "shell",
+   "category": "pro",
+   "desc": "洞石香槟金风，适合建筑空间与招商",
+   "primary": "#3B3832",
+   "underline": "",
+   "entry": "references/weixinhost/arch_estate.md",
+   "assets": {
+    "html": "references/weixinhost/html/arch_estate.html",
+    "md": "references/weixinhost/md/arch_estate.md"
+   },
+   "stats": {
+    "chars": 24919,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "data_report",
+   "name": "年度研报",
+   "kind": "shell",
+   "category": "pro",
+   "desc": "墨松绿白皮书风，适合行业研报与数据洞察",
+   "primary": "#164A41",
+   "underline": "",
+   "entry": "references/weixinhost/data_report.md",
+   "assets": {
+    "html": "references/weixinhost/html/data_report.html",
+    "md": "references/weixinhost/md/data_report.md"
+   },
+   "stats": {
+    "chars": 23441,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "ai_terminal",
+   "name": "AI·终端",
+   "kind": "shell",
+   "category": "pro",
+   "desc": "深色终端窗口，适合 AI 工具与效率软件",
+   "primary": "#4F4FC8",
+   "underline": "",
+   "entry": "references/weixinhost/ai_terminal.md",
+   "assets": {
+    "html": "references/weixinhost/html/ai_terminal.html",
+    "md": "references/weixinhost/md/ai_terminal.md"
+   },
+   "stats": {
+    "chars": 23137,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "public_welfare",
+   "name": "公益志愿",
+   "kind": "shell",
+   "category": "pro",
+   "desc": "暖红生态青，适合企业公益与志愿招募",
+   "primary": "#C44536",
+   "underline": "",
+   "entry": "references/weixinhost/public_welfare.md",
+   "assets": {
+    "html": "references/weixinhost/html/public_welfare.html",
+    "md": "references/weixinhost/md/public_welfare.md"
+   },
+   "stats": {
+    "chars": 20941,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "gov_party",
+   "name": "政务党建",
+   "kind": "shell",
+   "category": "pro",
+   "desc": "红金庄重，适合党建动态与政务简报",
+   "primary": "#C8161D",
+   "underline": "",
+   "entry": "references/weixinhost/gov_party.md",
+   "assets": {
+    "html": "references/weixinhost/html/gov_party.html",
+    "md": "references/weixinhost/md/gov_party.md"
+   },
+   "stats": {
+    "chars": 20876,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "corporate_bulletin",
+   "name": "企业内刊",
+   "kind": "shell",
+   "category": "pro",
+   "desc": "石墨铜金，适合企业内刊与新闻动态",
+   "primary": "#3A3F45",
+   "underline": "",
+   "entry": "references/weixinhost/corporate_bulletin.md",
+   "assets": {
+    "html": "references/weixinhost/html/corporate_bulletin.html",
+    "md": "references/weixinhost/md/corporate_bulletin.md"
+   },
+   "stats": {
+    "chars": 20475,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "legal_finance",
+   "name": "律政财税",
+   "kind": "shell",
+   "category": "pro",
+   "desc": "藏蓝金线，适合普法解读与财税合规",
+   "primary": "#1E3566",
+   "underline": "",
+   "entry": "references/weixinhost/legal_finance.md",
+   "assets": {
+    "html": "references/weixinhost/html/legal_finance.html",
+    "md": "references/weixinhost/md/legal_finance.md"
+   },
+   "stats": {
+    "chars": 19003,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "medical_care",
+   "name": "医护科普",
+   "kind": "shell",
+   "category": "pro",
+   "desc": "医护青蓝，适合医院门诊与健康科普",
+   "primary": "#18758C",
+   "underline": "",
+   "entry": "references/weixinhost/medical_care.md",
+   "assets": {
+    "html": "references/weixinhost/html/medical_care.html",
+    "md": "references/weixinhost/md/medical_care.md"
+   },
+   "stats": {
+    "chars": 16837,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "news_brief",
+   "name": "早报速递",
+   "kind": "shell",
+   "category": "pro",
+   "desc": "报头红黑细线，适合行业早报与资讯汇总",
+   "primary": "#C8231B",
+   "underline": "",
+   "entry": "references/weixinhost/news_brief.md",
+   "assets": {
+    "html": "references/weixinhost/html/news_brief.html",
+    "md": "references/weixinhost/md/news_brief.md"
+   },
+   "stats": {
+    "chars": 16735,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "technology",
+   "name": "科技发布",
+   "kind": "shell",
+   "category": "pro",
+   "desc": "科技深蓝，适合产品发布与科技资讯",
+   "primary": "#024BD8",
+   "underline": "",
+   "entry": "references/weixinhost/technology.md",
+   "assets": {
+    "html": "references/weixinhost/html/technology.html",
+    "md": "references/weixinhost/md/technology.md"
+   },
+   "stats": {
+    "chars": 10245,
+    "tables": 0
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "podcast_notes",
+   "name": "播客笔记",
+   "kind": "shell",
+   "category": "read",
+   "desc": "炭黑橙声波风，适合播客文字稿与对谈",
+   "primary": "#C64315",
+   "underline": "",
+   "entry": "references/weixinhost/podcast_notes.md",
+   "assets": {
+    "html": "references/weixinhost/html/podcast_notes.html",
+    "md": "references/weixinhost/md/podcast_notes.md"
+   },
+   "stats": {
+    "chars": 47310,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "cinema_ticket",
+   "name": "影评票根",
+   "kind": "shell",
+   "category": "read",
+   "desc": "勃艮第票根风，适合影评剧评与演出看展",
+   "primary": "#8C2332",
+   "underline": "",
+   "entry": "references/weixinhost/cinema_ticket.md",
+   "assets": {
+    "html": "references/weixinhost/html/cinema_ticket.html",
+    "md": "references/weixinhost/md/cinema_ticket.md"
+   },
+   "stats": {
+    "chars": 31098,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "nature_atlas",
+   "name": "博物图鉴",
+   "kind": "shell",
+   "category": "read",
+   "desc": "矿物青蝶翼图版，适合自然科普长文",
+   "primary": "#1B5E63",
+   "underline": "",
+   "entry": "references/weixinhost/nature_atlas.md",
+   "assets": {
+    "html": "references/weixinhost/html/nature_atlas.html",
+    "md": "references/weixinhost/md/nature_atlas.md"
+   },
+   "stats": {
+    "chars": 24539,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "ink_landscape",
+   "name": "新中式·山水",
+   "kind": "shell",
+   "category": "read",
+   "desc": "水墨远山朱印，适合国风品牌与文化非遗",
+   "primary": "#2F4440",
+   "underline": "",
+   "entry": "references/weixinhost/ink_landscape.md",
+   "assets": {
+    "html": "references/weixinhost/html/ink_landscape.html",
+    "md": "references/weixinhost/md/ink_landscape.md"
+   },
+   "stats": {
+    "chars": 22176,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "mind_healing",
+   "name": "心理疗愈",
+   "kind": "shell",
+   "category": "read",
+   "desc": "鼠尾草绿，适合心理科普与情绪成长",
+   "primary": "#3E6B5C",
+   "underline": "",
+   "entry": "references/weixinhost/mind_healing.md",
+   "assets": {
+    "html": "references/weixinhost/html/mind_healing.html",
+    "md": "references/weixinhost/md/mind_healing.md"
+   },
+   "stats": {
+    "chars": 21062,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "gallery_exhibit",
+   "name": "展讯画廊",
+   "kind": "shell",
+   "category": "read",
+   "desc": "克莱因蓝画廊风，适合看展摄影导览",
+   "primary": "#1B3CE8",
+   "underline": "",
+   "entry": "references/weixinhost/gallery_exhibit.md",
+   "assets": {
+    "html": "references/weixinhost/html/gallery_exhibit.html",
+    "md": "references/weixinhost/md/gallery_exhibit.md"
+   },
+   "stats": {
+    "chars": 20831,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "parenting_baby",
+   "name": "母婴亲子",
+   "kind": "shell",
+   "category": "read",
+   "desc": "奶杏暖黄，适合育儿科普与亲子故事",
+   "primary": "#9B561E",
+   "underline": "",
+   "entry": "references/weixinhost/parenting_baby.md",
+   "assets": {
+    "html": "references/weixinhost/html/parenting_baby.html",
+    "md": "references/weixinhost/md/parenting_baby.md"
+   },
+   "stats": {
+    "chars": 18444,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "interview",
+   "name": "人物专访",
+   "kind": "shell",
+   "category": "read",
+   "desc": "杂志引号问答块，适合人物故事与创始人访谈",
+   "primary": "#A23E2F",
+   "underline": "",
+   "entry": "references/weixinhost/interview.md",
+   "assets": {
+    "html": "references/weixinhost/html/interview.html",
+    "md": "references/weixinhost/md/interview.md"
+   },
+   "stats": {
+    "chars": 18190,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "literary_excerpt",
+   "name": "文艺书摘",
+   "kind": "shell",
+   "category": "read",
+   "desc": "暖纸双线框，适合书评影评与夜读叙事",
+   "primary": "#8C3B23",
+   "underline": "",
+   "entry": "references/weixinhost/literary_excerpt.md",
+   "assets": {
+    "html": "references/weixinhost/html/literary_excerpt.html",
+    "md": "references/weixinhost/md/literary_excerpt.md"
+   },
+   "stats": {
+    "chars": 18006,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "study_notes",
+   "name": "干货笔记",
+   "kind": "shell",
+   "category": "read",
+   "desc": "几何蓝调，适合学习笔记与干货教程",
+   "primary": "#4B6CB7",
+   "underline": "",
+   "entry": "references/weixinhost/study_notes.md",
+   "assets": {
+    "html": "references/weixinhost/html/study_notes.html",
+    "md": "references/weixinhost/md/study_notes.md"
+   },
+   "stats": {
+    "chars": 17424,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "cute",
+   "name": "萌趣日常",
+   "kind": "shell",
+   "category": "read",
+   "desc": "暖橙气泡，适合轻松可爱的日常表达",
+   "primary": "#FF7C24",
+   "underline": "",
+   "entry": "references/weixinhost/cute.md",
+   "assets": {
+    "html": "references/weixinhost/html/cute.html",
+    "md": "references/weixinhost/md/cute.md"
+   },
+   "stats": {
+    "chars": 10355,
+    "tables": 0
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "insight",
+   "name": "智研",
+   "kind": "shell",
+   "category": "basic",
+   "desc": "冷静蓝调，适合行业观察与数据分析",
+   "primary": "#214B6B",
+   "underline": "",
+   "entry": "references/weixinhost/insight.md",
+   "assets": {
+    "html": "references/weixinhost/html/insight.html",
+    "md": "references/weixinhost/md/insight.md"
+   },
+   "stats": {
+    "chars": 12645,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "golden_report",
+   "name": "金序",
+   "kind": "shell",
+   "category": "basic",
+   "desc": "克制墨金，适合商业案例与年度复盘",
+   "primary": "#776132",
+   "underline": "",
+   "entry": "references/weixinhost/golden_report.md",
+   "assets": {
+    "html": "references/weixinhost/html/golden_report.html",
+    "md": "references/weixinhost/md/golden_report.md"
+   },
+   "stats": {
+    "chars": 11982,
+    "tables": 1
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "action",
+   "name": "行动",
+   "kind": "shell",
+   "category": "basic",
+   "desc": "醒目橙调，适合活动、新品与行动指南",
+   "primary": "#C45132",
+   "underline": "",
+   "entry": "references/weixinhost/action.md",
+   "assets": {
+    "html": "references/weixinhost/html/action.html",
+    "md": "references/weixinhost/md/action.md"
+   },
+   "stats": {
+    "chars": 10995,
+    "tables": 0
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "default",
+   "name": "经典",
+   "kind": "shell",
+   "category": "basic",
+   "desc": "稳重蓝调，适合大多数通用文章",
+   "primary": "#1F5EA8",
+   "underline": "",
+   "entry": "references/weixinhost/default.md",
+   "assets": {
+    "html": "references/weixinhost/html/default.html",
+    "md": "references/weixinhost/md/default.md"
+   },
+   "stats": {
+    "chars": 10375,
+    "tables": 0
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "forest",
+   "name": "森野",
+   "kind": "shell",
+   "category": "basic",
+   "desc": "沉静森绿，适合自然与可持续生活",
+   "primary": "#4B684A",
+   "underline": "",
+   "entry": "references/weixinhost/forest.md",
+   "assets": {
+    "html": "references/weixinhost/html/forest.html",
+    "md": "references/weixinhost/md/forest.md"
+   },
+   "stats": {
+    "chars": 9583,
+    "tables": 0
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "fresh",
+   "name": "清爽",
+   "kind": "shell",
+   "category": "basic",
+   "desc": "清透青绿，适合生活与日常分享",
+   "primary": "#0D806F",
+   "underline": "",
+   "entry": "references/weixinhost/fresh.md",
+   "assets": {
+    "html": "references/weixinhost/html/fresh.html",
+    "md": "references/weixinhost/md/fresh.md"
+   },
+   "stats": {
+    "chars": 9205,
+    "tables": 0
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "grace",
+   "name": "优雅",
+   "kind": "shell",
+   "category": "basic",
+   "desc": "雅紫留白，适合品牌长文与随笔",
+   "primary": "#6C5278",
+   "underline": "",
+   "entry": "references/weixinhost/grace.md",
+   "assets": {
+    "html": "references/weixinhost/html/grace.html",
+    "md": "references/weixinhost/md/grace.md"
+   },
+   "stats": {
+    "chars": 8275,
+    "tables": 0
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "paper",
+   "name": "纸感",
+   "kind": "shell",
+   "category": "basic",
+   "desc": "暖纸棕调，适合故事与生活复盘",
+   "primary": "#8A5A2B",
+   "underline": "",
+   "entry": "references/weixinhost/paper.md",
+   "assets": {
+    "html": "references/weixinhost/html/paper.html",
+    "md": "references/weixinhost/md/paper.md"
+   },
+   "stats": {
+    "chars": 7651,
+    "tables": 0
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "simple",
+   "name": "简洁",
+   "kind": "shell",
+   "category": "basic",
+   "desc": "黑白少装饰，适合通知与干货",
+   "primary": "#33363A",
+   "underline": "",
+   "entry": "references/weixinhost/simple.md",
+   "assets": {
+    "html": "references/weixinhost/html/simple.html",
+    "md": "references/weixinhost/md/simple.md"
+   },
+   "stats": {
+    "chars": 7623,
+    "tables": 0
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  },
+  {
+   "id": "warm_story",
+   "name": "暖叙",
+   "kind": "shell",
+   "category": "basic",
+   "desc": "莓果暖调，适合人物与情绪故事",
+   "primary": "#A64F61",
+   "underline": "",
+   "entry": "references/weixinhost/warm_story.md",
+   "assets": {
+    "html": "references/weixinhost/html/warm_story.html",
+    "md": "references/weixinhost/md/warm_story.md"
+   },
+   "stats": {
+    "chars": 6660,
+    "tables": 0
+   },
+   "batch": "weixinhost",
+   "addedAt": "2026-12-18",
+   "updatedAt": "2026-12-18"
+  }
+ ]
+}
