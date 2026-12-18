@@ -42,3 +42,7 @@
 3. 跑 `python3 scripts/component_lint.py .` 确认 0 ERROR。
 
 > 用户想要全新风格时，可走 `references/theme-generator.md` 的自定义主题生成流程：按偏好/参考图生成区块库（预览存 `assets/theme-previews/`），确认后转标准主题库并按上面流程登记。
+
+## 另一条线：成品模板库（75 套）
+
+上表内置主题是「组件库 + 自动排版」。若用户要的是**现成版式的成品壳**（节日推文、活动招募、会员礼遇、影评票根、播客笔记、企业简报等强版式场景），改走 `references/weixinhost-index.md` 的 75 套成品模板：每套含可直接粘贴的完整 HTML + 色板 + 结构大纲。两套体系互斥，一篇文只走一条。
